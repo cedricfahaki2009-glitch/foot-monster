@@ -211,6 +211,8 @@ def backtest(df, start_frac=0.5, step_days=14, w_ml=0.4, verbose=True):
     while cur <= end:
         nxt = cur + pd.Timedelta(days=step_days)
         train, test = df[df.date < cur], df[(df.date >= cur) & (df.date < nxt)]
+        if "core" in df.columns:  # on apprend avec tout, mais on n'évalue que les matchs du championnat
+            test = test[test["core"]]
         if len(test):
             m = GoalMachine(w_ml=w_ml).fit(train)
             for r in test.itertuples():
