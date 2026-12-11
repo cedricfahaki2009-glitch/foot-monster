@@ -22,4 +22,4 @@ jobs:
           FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
-          COMPETITIONS: "PL,FL1,PD"
+          COMPETITIONS: "PL,FL1,PD,SA,BL1"
