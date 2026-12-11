@@ -151,7 +151,7 @@ class FeatureState:
 # Machine complète
 # --------------------------------------------------------------------------- #
 class GoalMachine:
-    def __init__(self, w_ml=0.4, half_life_days=365):
+    def __init__(self, w_ml=0.4, half_life_days=730):
         self.w_ml = w_ml
         self.dc = DixonColes(half_life_days=half_life_days)
 
