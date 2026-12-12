@@ -295,6 +295,30 @@ matchCard = function (p, open) {
   return open ? h.replace(/<\/button>\s*$/, compareHtml(p) + "</button>") : h;
 };
 /* ===== fin comparaison ===== */
+/* ===== Absents connus (ajout) ===== */
+const ABS = {};
+(function () {
+  if (CFG.url.startsWith("__")) return;
+  q("absences?select=*&limit=300").then(rows => { rows.forEach(r => ABS[r.match_id] = r); render(); }).catch(() => {});
+})();
+function absHtml(p) {
+  const a = ABS[p.match_id];
+  if (!a) return "";
+  const fmt = d => d ? new Date(d).toLocaleDateString("fr-FR", { day: "numeric", month: "short" }) : "date inconnue";
+  const side = (nom, s) => {
+    if (!s) return "";
+    const l = (s.absents || []).map(x => `<div class="bar"><span>${esc(x.name)}</span><span style="text-align:right;color:var(--muted)">${esc(x.reason || "blessé")}</span><span class="v">${x.until ? "→ " + fmt(x.until) : "?"}</span></div>`).join("");
+    return `<p class="note"><b>${esc(nom)}</b> : ${l ? "" : "aucun absent signalé parmi les " + s.suivis + " joueurs suivis"}</p>${l}`;
+  };
+  return `<div class="sec">Absents connus (blessures)</div>${side(p.home, a.home)}${side(p.away, a.away)}
+    <p class="note">Source : Highlightly, joueurs du dernier match de chaque équipe (environ 14). Information seulement : ces absences ne sont pas encore prises en compte dans les probabilités, et la liste peut être incomplète.</p>`;
+}
+const _matchCard3 = matchCard;
+matchCard = function (p, open) {
+  const h = _matchCard3(p, open);
+  return open ? h.replace(/<\/button>\s*$/, absHtml(p) + "</button>") : h;
+};
+/* ===== fin absents ===== */
   
   function render() {
   for (const t of ["next", "past", "acc"]) $("#t-" + t).setAttribute("aria-selected", t === tab);
