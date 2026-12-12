@@ -204,8 +204,56 @@ function renderAcc() {
       <p class="note">Le modèle doit faire mieux que la moyenne simple : plus de bonnes réponses, moins d'erreur.</p></div>`;
   }).join("");
 }
+function verdict(e, b) {
+  const d = b["Brier_O2.5"] - e["Brier_O2.5"];  // positif = le modèle est meilleur
+  if (d > 0.002) return ["good", "Meilleur que la méthode simple"];
+  if (d < -0.002) return ["bad", "Moins bon que la méthode simple"];
+  return ["mid", "À peu près égal à la méthode simple"];
+}
 
-function render() {
+function renderLive() {
+  const done = data.past.filter(p => p.res && (league === "ALL" || p.competition === league));
+  if (!done.length) return "";
+  const hit = done.filter(p => (p.over25 > 0.5) === (p.res.home_goals + p.res.away_goals >= 3)).length;
+  const few = done.length < 50 ? "Encore trop peu de matchs pour en tirer une conclusion : ce chiffre bouge beaucoup au début." : "Ce chiffre se stabilise quand le nombre de matchs augmente.";
+  return `<div class="card"><h3>En conditions réelles</h3>
+    <p class="note">Depuis que le robot publie ses prédictions avant les matchs, sur <b>${done.length} matchs</b> terminés :</p>
+    <div class="row"><span class="big ok">${Math.round(hit / done.length * 100)} %</span><span class="note">de bonnes réponses sur « plus ou moins de 2,5 buts » (${hit} sur ${done.length})</span></div>
+    <p class="note">${few}</p></div>`;
+}
+
+function renderAcc() {
+  const latest = {};
+  for (const r of data.runs) if (!latest[r.competition]) latest[r.competition] = r;
+  const items = Object.values(latest).filter(r => league === "ALL" || r.competition === league);
+  const intro = `<div class="card"><h3>Comment lire cette page</h3>
+    <p class="note">Le modèle est testé sur des matchs <b>déjà joués</b>, qu'il n'a jamais vus pendant son apprentissage : il prédit chaque match comme s'il ne connaissait pas le résultat, puis on compare avec ce qui s'est vraiment passé.</p>
+    <p class="note">On le compare à une <b>méthode simple</b> : annoncer pour chaque match la moyenne de buts du championnat. Si le modèle ne la bat pas, il ne sert à rien.</p>
+    <p class="note"><b>Important :</b> le total de buts est très aléatoire. Un bon modèle devine « plus ou moins de 2,5 buts » environ 55 à 60 % du temps (pile ou face = 50 %). Nos tests montrent que les cotes des bookmakers sont un peu plus précises que ce modèle : il sert à comprendre un match, pas à parier de l'argent.</p></div>`;
+  if (!items.length) return intro + `<div class="card"><p class="note">Le premier test de précision sera disponible après le prochain passage du robot (une fois par jour).</p></div>`;
+  const cards = items.map(r => {
+    const m = r.metrics.models || {}, e = m.ensemble, b = m.baseline;
+    if (!e || !b) return "";
+    const [cls, label] = verdict(e, b);
+    const col = { good: "ok", bad: "ko", mid: "" }[cls];
+    const hitE = e["hit_O/U2.5"], hitB = b["hit_O/U2.5"];
+    return `<div class="card"><h3>${esc(LIGUES[r.competition] || r.competition)}</h3>
+      <p class="note">Test du ${new Date(r.run_at).toLocaleDateString("fr-FR")}, le modèle ayant appris sur ${r.metrics.n_matches} matchs.</p>
+      <p class="lead"><b class="${col}">${label}</b></p>
+      <div class="sec">Plus ou moins de 2,5 buts</div>
+      ${bar("Modèle", hitE)}${bar("Méthode simple", hitB, true)}
+      <p class="note">Sur 100 matchs, le modèle devine juste environ ${Math.round(hitE * 100)} fois (la méthode simple : ${Math.round(hitB * 100)}). Pile ou face : 50.</p>
+      <div class="sec">Erreur sur le nombre de buts</div>
+      <div class="row"><span class="pill">Modèle : ${e.MAE_total.toFixed(2)} but</span><span class="pill">Méthode simple : ${b.MAE_total.toFixed(2)} but</span></div>
+      <p class="note">En moyenne, le total prévu s'écarte du total réel d'environ ${e.MAE_total.toFixed(1)} but. Plus c'est bas, mieux c'est. Un écart de 1 but est normal.</p>
+      <div class="sec">Qualité des pourcentages</div>
+      <div class="row"><span class="pill">Modèle : ${e["Brier_O2.5"].toFixed(3)}</span><span class="pill">Méthode simple : ${b["Brier_O2.5"].toFixed(3)}</span></div>
+      <p class="note">Note de 0 à 0,25 : 0,25 = hasard complet, 0 = parfait. Plus c'est bas, plus les pourcentages annoncés sont justes.</p></div>`;
+  }).join("");
+  return renderLive() + cards + intro;
+}
+
+  function render() {
   for (const t of ["next", "past", "acc"]) $("#t-" + t).setAttribute("aria-selected", t === tab);
   $("#view").innerHTML = tab === "next" ? renderNext() : tab === "past" ? renderPast() : renderAcc();
   document.querySelectorAll(".match").forEach(b => b.onclick = () => { openId = openId === b.dataset.id ? null : b.dataset.id; render(); });
