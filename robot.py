@@ -6,11 +6,11 @@ import sys
 from collections import Counter
 import time
 from datetime import date, timedelta
-
+import numpy as np
 import pandas as pd
 import requests
 
-from foot_monster import GoalMachine, backtest
+from foot_monster import GoalMachine, backtest, summarize
 
 FD_KEY = os.environ["FOOTBALL_DATA_KEY"]
 SB_URL = os.environ["SUPABASE_URL"].strip().rstrip("/")
