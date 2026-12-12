@@ -238,7 +238,14 @@ def run_competition(code, cl_rows=()):
         when = pd.Timestamp(r["utc_date"])
         if when > limit:
             continue
-        s = machine.predict(r["home"], r["away"], when.tz_convert(None).normalize())
+        M = machine.variants(r["home"], r["away"], when.tz_convert(None).normalize())["ensemble"]
+        s = summarize(M)
+        best = np.argsort(M, axis=None)[::-1][:5]
+        top_scores = [[f"{k // M.shape[1]}-{k % M.shape[1]}", round(float(M.flat[k]), 4)] for k in best]
+        diff = np.zeros(7)  # écart de buts domicile - extérieur : -3 ou moins ... +3 ou plus
+        for a in range(M.shape[0]):
+            for b in range(M.shape[1]):
+                diff[min(max(a - b, -3), 3) + 3] += M[a, b]
         pt = [float(x) for x in s["p_total"]]
         i, j, _ = s["top_score"]
         preds.append({
@@ -248,6 +255,7 @@ def run_competition(code, cl_rows=()):
             "over35": round(s["over3.5"], 4), "over45": round(s["over4.5"], 4), "btts": round(s["btts"], 4),
             "p_home": round(s["p_home"], 4), "p_draw": round(s["p_draw"], 4), "p_away": round(s["p_away"], 4),
             "top_score": f"{i}-{j}", "p_total": [round(x, 4) for x in pt[:7]] + [round(sum(pt[7:]), 4)],
+            "top_scores": top_scores, "p_diff": [round(float(x), 4) for x in diff],
             "w_ml": w, "updated_at": pd.Timestamp.now(tz="UTC").isoformat(),
         })
     if preds:
