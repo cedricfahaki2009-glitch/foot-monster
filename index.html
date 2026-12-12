@@ -272,7 +272,7 @@ matchCard = function (p, open) {
 };
 /* ===== fin convertisseur ===== */
 /* ===== Comparaison bookmakers + probabilité finale (ajout) ===== */
-const W_MARCHE = 0.7; // poids provisoire du marché (à valider par backtest)
+const W_MARCHE = 0.9; // validé par backtest : 90-100 % marché, le modèle seul ne bat pas les bookmakers
 const ODDS = {};
 (function () {
   if (CFG.url.startsWith("__")) return;
