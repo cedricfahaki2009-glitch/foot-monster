@@ -252,7 +252,26 @@ function renderAcc() {
   }).join("");
   return renderLive() + cards + intro;
 }
-
+/* ===== Convertisseur de cotes (ajout) ===== */
+const MARGE = 0.065;
+const cote = (p, m) => { const x = Math.min(Math.max(p, 0.01), 0.99) * (1 + m); return (1 / Math.min(x, 0.995)).toFixed(2).replace(".", ","); };
+function cotesHtml(p) {
+  const ligne = (lab, v) => `<div class="bar"><span>${lab}</span><span style="text-align:right">${cote(v, 0)}</span><span class="v">${cote(v, MARGE)}</span></div>`;
+  const has1x2 = p.p_home != null;
+  return `<div class="sec">Cotes calculées depuis nos probabilités</div>
+    <div class="bar"><span></span><span style="text-align:right;color:var(--muted)">cote juste</span><span class="v" style="color:var(--muted)">type bookmaker</span></div>
+    ${ligne("+2,5 buts", p.over25)}${ligne("-2,5 buts", 1 - p.over25)}
+    ${ligne("Les 2 marquent : oui", p.btts)}${ligne("Les 2 marquent : non", 1 - p.btts)}
+    ${has1x2 ? ligne(esc(p.home) + " gagne", p.p_home) + ligne("Match nul", p.p_draw) + ligne(esc(p.away) + " gagne", p.p_away) : ""}
+    <p class="note">Cote juste = 1 ÷ probabilité. « Type bookmaker » ajoute une marge de 6,5 % (celle mesurée sur 1 423 matchs). Ce sont nos cotes, pas celles d'un vrai bookmaker.</p>`;
+}
+const _matchCard = matchCard;
+matchCard = function (p, open) {
+  const h = _matchCard(p, open);
+  return open ? h.replace(/<\/button>\s*$/, cotesHtml(p) + "</button>") : h;
+};
+/* ===== fin convertisseur ===== */
+  
   function render() {
   for (const t of ["next", "past", "acc"]) $("#t-" + t).setAttribute("aria-selected", t === tab);
   $("#view").innerHTML = tab === "next" ? renderNext() : tab === "past" ? renderPast() : renderAcc();
