@@ -271,6 +271,30 @@ matchCard = function (p, open) {
   return open ? h.replace(/<\/button>\s*$/, cotesHtml(p) + "</button>") : h;
 };
 /* ===== fin convertisseur ===== */
+/* ===== Comparaison bookmakers + probabilité finale (ajout) ===== */
+const W_MARCHE = 0.7; // poids provisoire du marché (à valider par backtest)
+const ODDS = {};
+(function () {
+  if (CFG.url.startsWith("__")) return;
+  q("odds?select=*&limit=500").then(rows => { rows.forEach(r => ODDS[r.match_id] = r); render(); }).catch(() => {});
+})();
+function compareHtml(p) {
+  const o = ODDS[p.match_id];
+  if (!o) return `<div class="sec">Comparaison avec les bookmakers</div><p class="note">Cotes des bookmakers pas encore disponibles pour ce match.</p>`;
+  const fin = (m, b) => b == null ? m : W_MARCHE * b + (1 - W_MARCHE) * m;
+  const L = (lab, m, b) => b == null ? "" : `<div class="bar"><span>${lab}</span><span style="text-align:right;color:var(--muted)">nous ${pct(m)} · eux ${pct(b)}</span><span class="v"><b>${pct(fin(m, b))}</b></span></div>`;
+  return `<div class="sec">Comparaison avec ${o.n_books} bookmaker(s)</div>
+    <div class="bar"><span></span><span style="text-align:right;color:var(--muted)">marge retirée</span><span class="v" style="color:var(--muted)">final</span></div>
+    ${L("+2,5 buts", p.over25, o.bk_over25)}${L("-2,5 buts", 1 - p.over25, o.bk_over25 == null ? null : 1 - o.bk_over25)}
+    ${p.p_home != null ? L(esc(p.home) + " gagne", p.p_home, o.bk_home) + L("Match nul", p.p_draw, o.bk_draw) + L(esc(p.away) + " gagne", p.p_away, o.bk_away) : ""}
+    <p class="note">Marge des bookmakers retirée (${(o.margin * 100).toFixed(1).replace(".", ",")} % ici). Probabilité finale = ${Math.round(W_MARCHE * 100)} % bookmakers + ${100 - Math.round(W_MARCHE * 100)} % notre modèle. Ce poids est provisoire : les bookmakers étaient plus précis que nous sur nos tests.</p>`;
+}
+const _matchCard2 = matchCard;
+matchCard = function (p, open) {
+  const h = _matchCard2(p, open);
+  return open ? h.replace(/<\/button>\s*$/, compareHtml(p) + "</button>") : h;
+};
+/* ===== fin comparaison ===== */
   
   function render() {
   for (const t of ["next", "past", "acc"]) $("#t-" + t).setAttribute("aria-selected", t === tab);
