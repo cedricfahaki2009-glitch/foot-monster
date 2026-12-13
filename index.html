@@ -319,6 +319,7 @@ matchCard = function (p, open) {
   return open ? h.replace(/<\/button>\s*$/, absHtml(p) + "</button>") : h;
 };
 /* ===== fin absents ===== */
+LIGUES.CL = "Ligue des champions";
   
   function render() {
   for (const t of ["next", "past", "acc"]) $("#t-" + t).setAttribute("aria-selected", t === tab);
