@@ -221,7 +221,7 @@ def map_cup_names(cup_names, league_names):
         if k in lg:
             mapping[c] = lg[k]
             continue
-        sub = [lk for lk in lg if k and len(k) >= 5 and set(k.split()) <= set(lk.split())]
+        sub = [lk for lk in lg if k and len(k) >= 4 and set(k.split()) <= set(lk.split())]
         if len(sub) == 1:
             mapping[c] = lg[sub[0]]
             continue
