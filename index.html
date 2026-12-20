@@ -343,7 +343,7 @@ matchCard = function (p, open) {
 /* ===== Étiquette "Sûr" sur le résultat 1X2 (ajout) : validée par backtest sur 1 394 matchs ===== */
 function sureR(p) {
   const o = ODDS[p.match_id];
-  if (!o || o.bk_home == null || o.bk_draw == null || o.bk_away == null || p.p_home == null || !LIGUES_SURES_R.has(p.competition)
+  if (!o || o.bk_home == null || o.bk_draw == null || o.bk_away == null || p.p_home == null || !LIGUES_SURES_R.has(p.competition);
   const norm = a => { const t = a[0] + a[1] + a[2]; return a.map(x => x / t); };
   const pk = norm([o.bk_home, o.bk_draw, o.bk_away]), pm = norm([p.p_home, p.p_draw, p.p_away]);
   const pf = pk.map((v, i) => W_MARCHE * v + (1 - W_MARCHE) * pm[i]);
