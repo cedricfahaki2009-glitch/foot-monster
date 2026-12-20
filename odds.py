@@ -91,6 +91,8 @@ def main():
                         out.append(row); ok += 1
                     break
         print(code, ":", len(evs), "matchs côté bookmakers,", ok, "associés au total", flush=True)
+    keys = ["match_id", "updated_at", "n_books", "margin", "bk_home", "bk_draw", "bk_away", "bk_over25"]
+    out = [{k: row.get(k) for k in keys} for row in out]
     if out:
         u = requests.post(f"{SB}/rest/v1/odds?on_conflict=match_id", timeout=30,
                           headers={**H, "Prefer": "resolution=merge-duplicates"}, json=out)
