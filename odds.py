@@ -7,7 +7,8 @@ KEY = os.environ.get("ODDS_API_KEY", "")
 SB = os.environ.get("SUPABASE_URL", "").rstrip("/")
 SBK = os.environ.get("SUPABASE_SERVICE_KEY", "")
 SPORTS = {"PL": "soccer_epl", "FL1": "soccer_france_ligue_one", "PD": "soccer_spain_la_liga",
-          "SA": "soccer_italy_serie_a", "BL1": "soccer_germany_bundesliga"}
+          "SA": "soccer_italy_serie_a", "BL1": "soccer_germany_bundesliga",
+          "PPL": "soccer_portugal_primeira_liga"}
 H = {"apikey": SBK, "Authorization": "Bearer " + SBK, "Content-Type": "application/json"}
 STOP = {"fc", "afc", "cf", "ac", "as", "sc", "us", "ssc", "rc", "rcd", "ud", "cd", "ca", "sv", "vfb", "vfl",
         "tsg", "fsv", "1", "04", "05", "96", "de", "the", "1899", "1909", "hsc", "calcio", "club", "real", "ssd"}
