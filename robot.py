@@ -21,7 +21,7 @@ SB_URL = os.environ["SUPABASE_URL"].strip().rstrip("/")
 SB_KEY = os.environ["SUPABASE_SERVICE_KEY"].strip()
 COMPETITIONS = [c.strip() for c in os.environ.get("COMPETITIONS", "PL,FL1,PD").split(",") if c.strip()]
 USE_HISTORY = os.environ.get("USE_HISTORY", "1").strip() == "1"  # 10 saisons de résultats (football-data.co.uk)
-HIST_CODES = {"PL": "E0", "FL1": "F1", "PD": "SP1", "SA": "I1", "BL1": "D1"}
+HIST_CODES = {"PL": "E0", "FL1": "F1", "PD": "SP1", "SA": "I1", "BL1": "D1", "PPL": "P1"}
 HIST_SEASONS = ["1516", "1617", "1718", "1819", "1920", "2021", "2122", "2223", "2324", "2425", "2526"]
 USE_CL = os.environ.get("USE_CL", "0").strip() == "1"  # utiliser la Ligue des champions pour apprendre
 SB_HEADERS = {"apikey": SB_KEY, "Authorization": f"Bearer {SB_KEY}", "Content-Type": "application/json"}
