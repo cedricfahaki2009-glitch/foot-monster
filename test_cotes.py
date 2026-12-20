@@ -12,7 +12,7 @@ import requests
 from test_meteo import sb_get, walk_forward, log
 
 COMPETITIONS = [c.strip() for c in os.environ.get("COMPETITIONS", "PL,FL1,PD,SA,BL1").split(",") if c.strip()]
-CODES = {"PL": "E0", "FL1": "F1", "PD": "SP1", "SA": "I1", "BL1": "D1"}
+CODES = {"PL": "E0", "FL1": "F1", "PD": "SP1", "SA": "I1", "BL1": "D1", "PPL": "P1"}
 SEASONS = ["2223", "2324", "2425", "2526"]
 PAIRS = [("AvgC>2.5", "AvgC<2.5"), ("B365C>2.5", "B365C<2.5"), ("Avg>2.5", "Avg<2.5"), ("B365>2.5", "B365<2.5")]
 
