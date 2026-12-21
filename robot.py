@@ -15,6 +15,7 @@ import pandas as pd
 import requests
 
 from foot_monster import GoalMachine, backtest, summarize
+from csvleagues import CSV_LEAGUES, CSV_ODDS, fetch_matches_csv
 
 FD_KEY = os.environ["FOOTBALL_DATA_KEY"]
 SB_URL = os.environ["SUPABASE_URL"].strip().rstrip("/")
