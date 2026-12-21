@@ -318,7 +318,7 @@ matchCard = function (p, open) {
 
 /* ===== Étiquette "Sûr" (ajout) : validée par backtest sur +/- 2,5 buts, 5 championnats ===== */
 const SEUIL_SUR = 0.65, LIGUES_SURES = new Set(["PL", "FL1", "PD", "SA", "BL1"]);
-const LIGUES_SURES_R = new Set(["PL", "FL1", "PD", "SA", "BL1", "PPL"]); /* PPL : seulement le 1X2, validé sur 1 683 matchs */
+const LIGUES_SURES_R = new Set(["PL", "FL1", "PD", "SA", "BL1", "PPL", "ELC"]); /* PPL : seulement le 1X2, validé sur 1 683 matchs */
 function surete(p) {
   const o = ODDS[p.match_id];
   if (!o || o.bk_over25 == null || !LIGUES_SURES.has(p.competition)) return null;
