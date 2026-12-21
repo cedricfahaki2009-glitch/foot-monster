@@ -11,7 +11,9 @@ def lire(url):
     print(f"\n== {url} -> HTTP {r.status_code}, {len(r.content)} octets")
     if r.status_code != 200:
         return None
-    return pd.read_csv(io.StringIO(r.content.decode("latin-1")), on_bad_lines="skip")
+    df = pd.read_csv(io.StringIO(r.content.decode("latin-1")), on_bad_lines="skip")
+    df.columns = [c.replace("ï»¿", "").strip() for c in df.columns]
+    return df
 
 
 def saison(code, s):
