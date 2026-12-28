@@ -76,3 +76,4 @@ th:first-child,td:first-child{text-align:left}th{color:var(--muted);font-weight:
 .tag.low{border-color:var(--warn);color:var(--warn)}
 .sec{font:600 11px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin:6px 0 0;padding-top:8px;border-top:1px dashed var(--line)}
 .note+.sec,.card>.sec:first-child{border-top:0;padding-top:0}
+nav button{border-radius:0}
