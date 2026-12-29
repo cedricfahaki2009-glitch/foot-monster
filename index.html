@@ -522,6 +522,7 @@ async function init() {
       past.forEach(p => p.res = byId[p.match_id]);
       await chargerCotes(past);
     }
+      await chargerCotes(next);
     data = { next, past, runs };
     const last = [...next, ...past].map(p => p.updated_at).filter(Boolean).sort().pop();
     $("#upd").textContent = last ? "Dernière mise à jour : " + new Date(last).toLocaleString("fr-FR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "";
