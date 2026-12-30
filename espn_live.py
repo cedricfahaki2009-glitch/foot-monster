@@ -110,8 +110,9 @@ class EspnClient:
     def __init__(self, http: PoliteClient) -> None:
         self.http = http
 
-    def scoreboard(self, ligue: str) -> List[Dict[str, Any]]:
-        data = self.http.get_json(f"{BASE}/{ligue}/scoreboard")
+    def scoreboard(self, ligue: str, dates: Optional[str] = None) -> List[Dict[str, Any]]:
+        data = self.http.get_json(f"{BASE}/{ligue}/scoreboard",
+                         params={"dates": dates} if dates else None)
         out: List[Dict[str, Any]] = []
         for ev in data.get("events", []) or []:
             try:
