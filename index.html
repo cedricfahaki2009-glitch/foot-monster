@@ -512,7 +512,7 @@ let LIVE = {};
 function livePill(p) {
   const l = LIVE[p.match_id];
   if (!l) return "";
-  const mi = /half/i.test(l.statut || "") ? "MI-TEMPS" : (l.minute || "");
+  const mi = /halftime/i.test(l.statut || "") ? "MI-TEMPS" : (l.minute || "");
   return `<span class="lv"><i></i>EN COURS ${esc(mi)} · ${l.home_goals}-${l.away_goals}</span>`;
 }
 async function chargerLive() {
