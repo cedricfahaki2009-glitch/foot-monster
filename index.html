@@ -517,7 +517,7 @@ function livePill(p) {
 }
 async function chargerLive() {
   try {
-    const since = new Date(Date.now() - 10 * 60e3).toISOString();
+    const since = new Date(Date.now() - 15 * 60e3).toISOString();
     const rows = await q(`live?select=*&state=eq.in&updated_at=gte.${since}`);
     const nv = Object.fromEntries(rows.map(r => [r.match_id, r]));
     const sig = o => JSON.stringify(Object.values(o).map(r => [r.match_id, r.minute, r.home_goals, r.away_goals, r.statut]));
