@@ -20,7 +20,7 @@ STOP = {"fc", "afc", "cf", "ac", "as", "sc", "us", "ssc", "rc", "rcd", "ud", "cd
         "vfl", "tsg", "fsv", "1", "04", "05", "96", "de", "the", "1899", "1909", "hsc", "calcio", "club"}
 
 
-PAUSE = 120  # secondes entre deux passages
+PAUSE = 60  # secondes entre deux passages
 
 
 def log(*a):
