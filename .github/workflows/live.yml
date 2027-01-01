@@ -1,7 +1,7 @@
 name: Voyant live
 on:
   schedule:
-    - cron: "*/20 * * * *"
+    - cron: "*/10 * * * *"
   workflow_dispatch:
 concurrency:
   group: live
@@ -18,6 +18,6 @@ jobs:
       - run: pip install requests
       - run: python live.py
         env:
-          LOOP_MIN: "50"
+          LOOP_MIN: "52"
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
