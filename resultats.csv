@@ -1,102 +1,95 @@
 jour,domicile,exterieur,buts_dom,buts_ext,date,competition
-46329,Queens Park Rangers FC,Burnley FC,1,1,2026-11-03,ELC
-46329,Derby County FC,Norwich City FC,0,4,2026-11-03,ELC
-46329,Watford FC,Lincoln City FC,1,0,2026-11-03,ELC
-46329,Preston North End FC,Sheffield United FC,2,3,2026-11-03,ELC
-46329,Portsmouth FC,Swansea City AFC,3,1,2026-11-03,ELC
-46329,Charlton Athletic FC,Bolton Wanderers FC,0,1,2026-11-03,ELC
-46329,Blackburn Rovers FC,Stoke City FC,1,2,2026-11-03,ELC
-46329,FK Bodø/Glimt,Lille OSC,0,0,2026-11-03,CL
-46329,Manchester United FC,AS Roma,3,2,2026-11-03,CL
+46329,LASK Linz,ŠK Slovan Bratislava,4,0,2026-11-03,CL
+46329,Villarreal CF,Paris Saint-Germain FC,0,6,2026-11-03,CL
 46329,Feyenoord Rotterdam,FC Internazionale Milano,0,3,2026-11-03,CL
 46329,FC Barcelona,Aston Villa FC,3,0,2026-11-03,CL
-46329,Club Atlético de Madrid,FC Bayern München,0,2,2026-11-03,CL
-46329,Villarreal CF,Paris Saint-Germain FC,0,6,2026-11-03,CL
-46329,West Bromwich Albion FC,Southampton FC,1,1,2026-11-03,ELC
-46329,LASK Linz,ŠK Slovan Bratislava,4,0,2026-11-03,CL
 46329,Birmingham City FC,Millwall FC,3,0,2026-11-03,ELC
-46330,PAE AEK,Real Madrid CF,2,3,2026-11-04,CL
+46329,Club Atlético de Madrid,FC Bayern München,0,2,2026-11-03,CL
+46329,Manchester United FC,AS Roma,3,2,2026-11-03,CL
+46329,FK Bodø/Glimt,Lille OSC,0,0,2026-11-03,CL
+46329,West Bromwich Albion FC,Southampton FC,1,1,2026-11-03,ELC
 46330,Fenerbahçe SK,Liverpool FC,3,2,2026-11-04,CL
+46330,PAE AEK,Real Madrid CF,2,3,2026-11-04,CL
 46330,Cardiff City FC,West Ham United FC,3,3,2026-11-04,ELC
 46330,Wrexham AFC,Middlesbrough FC,2,0,2026-11-04,ELC
-46330,PSV,Club Brugge KV,1,2,2026-11-04,CL
+46330,Viking FK,Sabah FK,4,1,2026-11-04,CL
+46330,SK Slavia Praha,Arsenal FC,1,2,2026-11-04,CL
+46330,Borussia Dortmund,Real Betis Balompié,2,1,2026-11-04,CL
 46330,Bristol City FC,Wolverhampton Wanderers FC,1,2,2026-11-04,ELC
+46330,PSV,Club Brugge KV,1,2,2026-11-04,CL
 46330,RB Leipzig,Manchester City FC,2,3,2026-11-04,CL
 46330,Racing Club de Lens,Como 1907,1,9,2026-11-04,CL
-46330,Borussia Dortmund,Real Betis Balompié,2,1,2026-11-04,CL
-46330,Viking FK,Sabah FK,4,1,2026-11-04,CL
 46330,FC Porto,SSC Napoli,4,1,2026-11-04,CL
-46330,SK Slavia Praha,Arsenal FC,1,2,2026-11-04,CL
 46331,Sporting Baie-Mahault,Siroco Les Abymes,0,1,2026-11-05,CDF
-46332,Braunschweig,Cottbus,0,0,2026-11-06,BL2
 46332,Dresden,Greuther Furth,3,0,2026-11-06,BL2
+46332,Braunschweig,Cottbus,0,0,2026-11-06,BL2
 46332,Willem II Tilburg,PEC Zwolle,1,1,2026-11-06,DED
 46332,Bristol Rovers,Cambridge United,2,0,2026-11-06,FAC
 46332,Hamburger SV,Borussia Mönchengladbach,3,1,2026-11-06,BL1
-46332,Venezia FC,Udinese Calcio,2,1,2026-11-06,SA
-46332,Toulouse FC,RC Strasbourg Alsace,3,1,2026-11-06,FL1
 46332,Oxford City,Leicester,2,4,2026-11-06,FAC
+46332,Toulouse FC,RC Strasbourg Alsace,3,1,2026-11-06,FL1
+46332,Venezia FC,Udinese Calcio,2,1,2026-11-06,SA
+46332,Sevilla FC,Deportivo Alavés,0,0,2026-11-06,PD
 46332,Everton FC,Coventry City FC,3,1,2026-11-06,PL
 46332,Derby County FC,Bolton Wanderers FC,3,1,2026-11-06,ELC
-46332,Sevilla FC,Deportivo Alavés,0,0,2026-11-06,PD
 46332,FC Famalicão,FC Arouca,1,0,2026-11-06,PPL
 46332,Olympique Cayenne,Etoile Matoury,1,3,2026-11-06,CDF
 46333,Holstein Kiel,Bielefeld,1,2,2026-11-07,BL2
-46333,Hertha,Wolfsburg,2,1,2026-11-07,BL2
-46333,Osnabruck,Kaiserslautern,0,1,2026-11-07,BL2
 46333,Nurnberg,Darmstadt,2,0,2026-11-07,BL2
+46333,Osnabruck,Kaiserslautern,0,1,2026-11-07,BL2
+46333,Hertha,Wolfsburg,2,1,2026-11-07,BL2
 46333,Portsmouth FC,Stoke City FC,1,2,2026-11-07,ELC
 46333,Leeds United FC,Tottenham Hotspur FC,1,0,2026-11-07,PL
 46333,Bristol City FC,Norwich City FC,0,5,2026-11-07,ELC
 46333,Wrexham AFC,Wolverhampton Wanderers FC,1,1,2026-11-07,ELC
 46333,Málaga CF,Real Racing Club de Santander,1,2,2026-11-07,PD
-46333,Cagliari Calcio,Frosinone Calcio,1,0,2026-11-07,SA
 46333,Torino FC,US Lecce,1,1,2026-11-07,SA
-46333,SC Paderborn 07,Eintracht Frankfurt,2,2,2026-11-07,BL1
+46333,Cagliari Calcio,Frosinone Calcio,1,0,2026-11-07,SA
 46333,Borussia Dortmund,SV 07 Elversberg,2,1,2026-11-07,BL1
-46333,RB Leipzig,FC Augsburg,5,2,2026-11-07,BL1
 46333,1. FSV Mainz 05,FC Bayern München,1,2,2026-11-07,BL1
-46333,Plymouth,Alvechurch,4,0,2026-11-07,FAC
-46333,Burton Albion,AFC Rushden & Diamonds,4,0,2026-11-07,FAC
-46333,Carlisle,Salford City,1,0,2026-11-07,FAC
-46333,Cheltenham,FC Halifax Town,2,0,2026-11-07,FAC
-46333,Crewe,AFC Wimbledon,2,1,2026-11-07,FAC
-46333,Dover,Wealdstone,2,0,2026-11-07,FAC
-46333,Bradford,Marine,7,0,2026-11-07,FAC
+46333,SC Paderborn 07,Eintracht Frankfurt,2,2,2026-11-07,BL1
+46333,RB Leipzig,FC Augsburg,5,2,2026-11-07,BL1
 46333,Eastleigh,Shrewsbury,1,2,2026-11-07,FAC
-46333,Fleetwood Town,Rochdale,1,1,2026-11-07,FAC
-46333,Guiseley AFC,Sutton United,1,0,2026-11-07,FAC
-46333,AFC Hornchurch,Blackpool,1,1,2026-11-07,FAC
 46333,Fulham FC,Newcastle United FC,1,1,2026-11-07,PL
 46333,Arsenal FC,Hull City AFC,1,0,2026-11-07,PL
-46333,Huddersfield,Exeter City,1,2,2026-11-07,FAC
-46333,Kidderminster Harriers,Doncaster,3,0,2026-11-07,FAC
-46333,Boreham Wood,Wigan,0,3,2026-11-07,FAC
-46333,Barnet,Tranmere Rovers,3,0,2026-11-07,FAC
-46333,Accrington ST,Wycombe,0,2,2026-11-07,FAC
 46333,Preston North End FC,Southampton FC,1,0,2026-11-07,ELC
 46333,West Bromwich Albion FC,Millwall FC,3,0,2026-11-07,ELC
 46333,Blackburn Rovers FC,West Ham United FC,2,1,2026-11-07,ELC
 46333,Watford FC,Middlesbrough FC,0,0,2026-11-07,ELC
 46333,Cardiff City FC,Burnley FC,5,4,2026-11-07,ELC
-46333,Charlton Athletic FC,Sheffield United FC,2,1,2026-11-07,ELC
-46333,Leyton Orient,Harborough Town,5,1,2026-11-07,FAC
-46333,Milton Keynes Dons,Swindon Town,2,1,2026-11-07,FAC
-46333,Newport County AFC,Walsall,3,1,2026-11-07,FAC
-46333,Bromley,Rotherham United,0,2,2026-11-07,FAC
-46333,Oxford United,Stevenage,0,1,2026-11-07,FAC
-46333,Port Vale,Scunthorpe,4,2,2026-11-07,FAC
-46333,Salisbury,Sholing,6,0,2026-11-07,FAC
-46333,York,Northampton Town FC,4,0,2026-11-07,FAC
 46333,Queens Park Rangers FC,Lincoln City FC,2,1,2026-11-07,ELC
-46333,Luton,Forest Green,2,0,2026-11-07,FAC
-46333,Mansfield Town FC,Macclesfield,3,0,2026-11-07,FAC
 46333,Birmingham City FC,Swansea City AFC,2,1,2026-11-07,ELC
-46333,Barnsley,Aldershot Town,7,2,2026-11-07,FAC
-46333,Chesterfield,Yeovil Town,4,3,2026-11-07,FAC
-46333,Colchester,Worcester City,1,0,2026-11-07,FAC
-46333,Gillingham,Barrow,0,1,2026-11-07,FAC
+46333,Accrington ST,Wycombe,0,2,2026-11-07,FAC
+46333,Barnet,Tranmere Rovers,3,0,2026-11-07,FAC
+46333,Plymouth,Alvechurch,4,0,2026-11-07,FAC
+46333,Mansfield Town FC,Macclesfield,3,0,2026-11-07,FAC
+46333,Luton,Forest Green,2,0,2026-11-07,FAC
 46333,Harrogate Town,AFC Fylde,1,4,2026-11-07,FAC
+46333,Gillingham,Barrow,0,1,2026-11-07,FAC
+46333,Colchester,Worcester City,1,0,2026-11-07,FAC
+46333,Chesterfield,Yeovil Town,4,3,2026-11-07,FAC
+46333,Boreham Wood,Wigan,0,3,2026-11-07,FAC
+46333,Barnsley,Aldershot Town,7,2,2026-11-07,FAC
+46333,Bradford,Marine,7,0,2026-11-07,FAC
+46333,Bromley,Rotherham United,0,2,2026-11-07,FAC
+46333,York,Northampton Town FC,4,0,2026-11-07,FAC
+46333,Salisbury,Sholing,6,0,2026-11-07,FAC
+46333,Port Vale,Scunthorpe,4,2,2026-11-07,FAC
+46333,Oxford United,Stevenage,0,1,2026-11-07,FAC
+46333,Newport County AFC,Walsall,3,1,2026-11-07,FAC
+46333,Milton Keynes Dons,Swindon Town,2,1,2026-11-07,FAC
+46333,Leyton Orient,Harborough Town,5,1,2026-11-07,FAC
+46333,Charlton Athletic FC,Sheffield United FC,2,1,2026-11-07,ELC
+46333,Burton Albion,AFC Rushden & Diamonds,4,0,2026-11-07,FAC
+46333,Carlisle,Salford City,1,0,2026-11-07,FAC
+46333,Cheltenham,FC Halifax Town,2,0,2026-11-07,FAC
+46333,Crewe,AFC Wimbledon,2,1,2026-11-07,FAC
+46333,Dover,Wealdstone,2,0,2026-11-07,FAC
+46333,Kidderminster Harriers,Doncaster,3,0,2026-11-07,FAC
+46333,Huddersfield,Exeter City,1,2,2026-11-07,FAC
+46333,AFC Hornchurch,Blackpool,1,1,2026-11-07,FAC
+46333,Guiseley AFC,Sutton United,1,0,2026-11-07,FAC
+46333,Fleetwood Town,Rochdale,1,1,2026-11-07,FAC
 46333,RCD Espanyol de Barcelona,RC Deportivo La Coruña,0,0,2026-11-07,PD
 46333,Fortuna Sittard,Telstar 1963,2,2,2026-11-07,DED
 46333,Parma Calcio 1913,Bologna FC 1909,1,2,2026-11-07,SA
@@ -105,28 +98,28 @@ jour,domicile,exterieur,buts_dom,buts_ext,date,competition
 46333,VfB Stuttgart,SV Werder Bremen,1,0,2026-11-07,BL1
 46333,Altrincham,Notts County,2,2,2026-11-07,FAC
 46333,ADO Den Haag,Sparta Rotterdam,3,1,2026-11-07,DED
-46333,FC Alverca,Casa Pia AC,1,1,2026-11-07,PPL
 46333,AJ Auxerre,Paris FC,0,1,2026-11-07,FL1
+46333,FC Alverca,Casa Pia AC,1,1,2026-11-07,PPL
 46333,AS Roma,US Sassuolo Calcio,3,0,2026-11-07,SA
+46333,Peterborough,Reading FC,0,5,2026-11-07,FAC
 46333,Valencia CF,Real Madrid CF,0,3,2026-11-07,PD
 46333,SBV Excelsior,Go Ahead Eagles,0,1,2026-11-07,DED
-46333,Peterborough,Reading FC,0,5,2026-11-07,FAC
 46333,Paris Saint-Germain FC,ES Troyes AC,1,0,2026-11-07,FL1
 46333,Sporting Clube de Portugal,Moreirense FC,1,0,2026-11-07,PPL
 46334,SC Heerenveen,Feyenoord Rotterdam,5,3,2026-11-08,DED
 46334,SSC Napoli,SS Lazio,1,1,2026-11-08,SA
+46334,Heidenheim,Hannover,2,2,2026-11-08,BL2
 46334,Stafford Rangers,Grimsby,3,3,2026-11-08,FAC
 46334,Bochum,Karlsruhe,3,2,2026-11-08,BL2
-46334,Heidenheim,Hannover,2,2,2026-11-08,BL2
 46334,Magdeburg,St Pauli,4,1,2026-11-08,BL2
 46334,Elche CF,Real Betis Balompié,0,2,2026-11-08,PD
 46334,FC Twente '65,AFC Ajax,2,2,2026-11-08,DED
-46334,Sunderland AFC,Chelsea FC,1,0,2026-11-08,PL
+46334,Brighton & Hove Albion FC,Brentford FC,2,0,2026-11-08,PL
+46334,Ipswich Town FC,AFC Bournemouth,1,2,2026-11-08,PL
 46334,Genoa CFC,AC Milan,1,2,2026-11-08,SA
 46334,AC Monza,Atalanta BC,0,1,2026-11-08,SA
 46334,Stade Rennais FC 1901,Lille OSC,1,2,2026-11-08,FL1
-46334,Ipswich Town FC,AFC Bournemouth,1,2,2026-11-08,PL
-46334,Brighton & Hove Albion FC,Brentford FC,2,0,2026-11-08,PL
+46334,Sunderland AFC,Chelsea FC,1,0,2026-11-08,PL
 46334,Crystal Palace FC,Liverpool FC,1,3,2026-11-08,PL
 46334,Cray Wanderers,Stockport County,2,2,2026-11-08,FAC
 46334,1. FC Köln,Bayer 04 Leverkusen,1,2,2026-11-08,BL1
@@ -134,12 +127,12 @@ jour,domicile,exterieur,buts_dom,buts_ext,date,competition
 46334,Real Sociedad de Fútbol,Rayo Vallecano de Madrid,1,0,2026-11-08,PD
 46334,CD Santa Clara,Gil Vicente FC,1,2,2026-11-08,PPL
 46334,CD Nacional,Académico de Viseu FC,1,0,2026-11-08,PPL
-46334,AZ,FC Groningen,4,3,2026-11-08,DED
 46334,SC Cambuur-Leeuwarden,PSV,2,5,2026-11-08,DED
+46334,AZ,FC Groningen,4,3,2026-11-08,DED
 46334,Angers SCO,OGC Nice,0,2,2026-11-08,FL1
-46334,Le Mans FC,AS Monaco FC,1,1,2026-11-08,FL1
-46334,Stade Brestois 29,Olympique Lyonnais,2,0,2026-11-08,FL1
 46334,Le Havre AC,FC Lorient,0,2,2026-11-08,FL1
+46334,Stade Brestois 29,Olympique Lyonnais,2,0,2026-11-08,FL1
+46334,Le Mans FC,AS Monaco FC,1,1,2026-11-08,FL1
 46334,SC Freiburg,1. FC Union Berlin,2,0,2026-11-08,BL1
 46334,Manchester United FC,Aston Villa FC,4,4,2026-11-08,PL
 46334,FC Internazionale Milano,Como 1907,2,0,2026-11-08,SA
@@ -149,84 +142,81 @@ jour,domicile,exterieur,buts_dom,buts_ext,date,competition
 46334,Vitória SC,FC Porto,1,2,2026-11-08,PPL
 46334,TSG 1899 Hoffenheim,FC Schalke 04,2,1,2026-11-08,BL1
 46334,FC Utrecht,NEC,2,3,2026-11-08,DED
-46334,ACF Fiorentina,Juventus FC,2,2,2026-11-08,SA
 46334,Racing Club de Lens,Olympique de Marseille,1,2,2026-11-08,FL1
+46334,ACF Fiorentina,Juventus FC,2,2,2026-11-08,SA
 46334,Club Atlético de Madrid,FC Barcelona,1,2,2026-11-08,PD
 46334,CF Estrela da Amadora,Sport Lisboa e Benfica,2,3,2026-11-08,PPL
 46334,Rio Ave FC,Sporting Clube de Braga,0,1,2026-11-08,PPL
 46335,Plymouth Parkway,Berkhamsted,1,1,2026-11-09,FAC
-46336,Anaitasuna,Alavés,1,6,2026-11-10,CDR
 46336,Pamplona,Eibar,0,3,2026-11-10,CDR
+46336,Anaitasuna,Alavés,1,6,2026-11-10,CDR
+46336,Trival Valderas,Leganes,0,1,2026-11-10,CDR
 46336,Mijas Las Lagunas,Real Jaén,1,2,2026-11-10,CDR
 46336,Amorebieta,UD Logroñés,1,0,2026-11-10,CDR
-46336,Trival Valderas,Leganes,0,1,2026-11-10,CDR
 46336,Tavernes,Valencia,0,6,2026-11-10,CDR
 46338,Calvo Sotelo,Albacete,0,3,2026-11-12,CDR
 46338,Tarancón,Levante,1,1,2026-11-12,CDR
-46338,Chambéry,Grenoble,0,2,2026-11-12,CDF
 46338,Navalcarnero,Real Betis,2,2,2026-11-12,CDR
-46339,St-Philbert Gd Lieu,La Roche VF,1,3,2026-11-13,CDF
-46339,Dijon,Orléans,1,2,2026-11-13,CDF
+46338,Chambéry,Grenoble,0,2,2026-11-12,CDF
 46339,La Neuvillette,Valenciennes,2,2,2026-11-13,CDF
+46339,Dijon,Orléans,1,2,2026-11-13,CDF
+46339,St-Philbert Gd Lieu,La Roche VF,1,3,2026-11-13,CDF
 46339,Salamanca UDS,Celta de Vigo,0,5,2026-11-13,CDR
-46340,Versailles,Rodez,3,2,2026-11-14,CDF
 46340,Balagne,Montpellier HSC,0,5,2026-11-14,CDF
+46340,Versailles,Rodez,3,2,2026-11-14,CDF
 46340,Le Puy Foot,Diables Noirs,4,0,2026-11-14,CDF
 46340,Tourcoing,Reims,0,1,2026-11-14,CDF
 46340,Boulay,Sochaux,2,2,2026-11-14,CDF
 46340,Rhone-crussol,Fréjus St-Raphaël,0,3,2026-11-14,CDF
 46340,Chalon,Hauts Lyonnais,0,3,2026-11-14,CDF
-46340,Vendée Fontenay,Clermont Foot,0,5,2026-11-14,CDF
 46340,Choisy au Bac,Caen,0,2,2026-11-14,CDF
-46340,Tinteniac,Concarneau,1,4,2026-11-14,CDF
+46340,Vendée Fontenay,Clermont Foot,0,5,2026-11-14,CDF
+46340,Firminy,Annecy,1,1,2026-11-14,CDF
 46340,Croix Football IC,Thaon,1,2,2026-11-14,CDF
 46340,Le Poiré sur Vie,USSA Vertou,2,1,2026-11-14,CDF
-46340,Cheruy,Bourg-en-bresse 01,1,5,2026-11-14,CDF
 46340,St Sebastien,La Baule-le Pouliguen,0,2,2026-11-14,CDF
-46340,Firminy,Annecy,1,1,2026-11-14,CDF
+46340,Tinteniac,Concarneau,1,4,2026-11-14,CDF
+46340,Cheruy,Bourg-en-bresse 01,1,5,2026-11-14,CDF
 46340,Koetzingue,Biesheim,1,3,2026-11-14,CDF
+46340,Dunkerque,Quevilly,0,3,2026-11-14,CDF
 46340,Saint-Brieuc,Rouen,0,0,2026-11-14,CDF
 46340,Châteaubriant,Horizon Patho,5,0,2026-11-14,CDF
 46340,Stade Béthunois FC,Nancy,3,3,2026-11-14,CDF
 46340,Racing Besançon,APM Metz,4,1,2026-11-14,CDF
+46340,ASPTT Dijon,Selongey,0,2,2026-11-14,CDF
+46340,Caen PTT,FC Chambly Oise,2,3,2026-11-14,CDF
+46340,Amnéville,Sundhoffen,0,1,2026-11-14,CDF
+46340,Vitré,Saint-Pierre Milizac,1,2,2026-11-14,CDF
+46340,Vesoul,Fleury 91,2,2,2026-11-14,CDF
+46340,Strasbourg Koenigshoffen,Oberlauterbach,1,2,2026-11-14,CDF
+46340,St Ouen l'Aumône,Boulogne,1,0,2026-11-14,CDF
+46340,Saint-Omer,Vire,2,2,2026-11-14,CDF
+46340,SAG Cestas FC,Bayonne,0,1,2026-11-14,CDF
 46340,Pontivy GSI,TA Rennes,2,2,2026-11-14,CDF
 46340,Cheminots Paray,Villefranche,0,3,2026-11-14,CDF
 46340,Lyon Duchère,Feurs,1,4,2026-11-14,CDF
-46340,Dunkerque,Quevilly,0,3,2026-11-14,CDF
-46340,Cournon,Chassieu Décines,2,2,2026-11-14,CDF
-46340,ASPTT Dijon,Selongey,0,2,2026-11-14,CDF
-46340,Caen PTT,FC Chambly Oise,2,3,2026-11-14,CDF
-46340,St Ouen l'Aumône,Boulogne,1,0,2026-11-14,CDF
-46340,Strasbourg Koenigshoffen,Oberlauterbach,1,2,2026-11-14,CDF
-46340,Amnéville,Sundhoffen,0,1,2026-11-14,CDF
-46340,Vesoul,Fleury 91,2,2,2026-11-14,CDF
-46340,Grau-du-Roi,Riviera,2,4,2026-11-14,CDF
-46340,Vitré,Saint-Pierre Milizac,1,2,2026-11-14,CDF
-46340,Contres,Linas-Montlhery,0,4,2026-11-14,CDF
-46340,Saint-Omer,Vire,2,2,2026-11-14,CDF
 46340,Le Touquet,Avranches,2,3,2026-11-14,CDF
-46340,SAG Cestas FC,Bayonne,0,1,2026-11-14,CDF
+46340,Grau-du-Roi,Riviera,2,4,2026-11-14,CDF
+46340,Cournon,Chassieu Décines,2,2,2026-11-14,CDF
+46340,Contres,Linas-Montlhery,0,4,2026-11-14,CDF
 46340,Balma,Castanet,1,1,2026-11-14,CDF
-46340,Chauny,Le Pays du Valois,0,2,2026-11-14,CDF
-46340,Brive,Angoulême,0,3,2026-11-14,CDF
-46340,Buxerolles,Sablé,0,7,2026-11-14,CDF
-46340,Lannion,Guingamp,0,0,2026-11-14,CDF
-46340,Lourdes,Pau FC,0,4,2026-11-14,CDF
 46340,Macaire,Nueillaubiers,0,2,2026-11-14,CDF
-46340,Stade Bordelais,Mazeres,1,1,2026-11-14,CDF
-46340,Boulazac,Anglet Genets,3,3,2026-11-14,CDF
-46340,Claira/laurent,Puissalicon,2,2,2026-11-14,CDF
-46340,Bressuire,Challans,3,1,2026-11-14,CDF
-46340,Avenir Foot Lozère,Entente Crest-aouste,1,0,2026-11-14,CDF
 46340,Cpb Brequigny,Montluçon,0,1,2026-11-14,CDF
+46340,Claira/laurent,Puissalicon,2,2,2026-11-14,CDF
+46340,Chauny,Le Pays du Valois,0,2,2026-11-14,CDF
+46340,Buxerolles,Sablé,0,7,2026-11-14,CDF
+46340,Stade Bordelais,Mazeres,1,1,2026-11-14,CDF
+46340,Brive,Angoulême,0,3,2026-11-14,CDF
+46340,Bressuire,Challans,3,1,2026-11-14,CDF
+46340,Lourdes,Pau FC,0,4,2026-11-14,CDF
+46340,Boulazac,Anglet Genets,3,3,2026-11-14,CDF
+46340,Avenir Foot Lozère,Entente Crest-aouste,1,0,2026-11-14,CDF
+46340,Lannion,Guingamp,0,0,2026-11-14,CDF
 46340,Om Cambrai,Amiens,0,3,2026-11-14,CDF
 46341,Tefana,Thionville Lusitanos,0,4,2026-11-15,CDF
 46341,Castelbourgeois,Nantes,1,9,2026-11-15,CDF
-46341,Talange,Baume Dames,2,0,2026-11-15,CDF
-46341,Saint-Renan,Laval,1,2,2026-11-15,CDF
 46341,Seyssinet-Pariset,Nimes,0,2,2026-11-15,CDF
 46341,Sedan,Bourges Foot 18,2,0,2026-11-15,CDF
-46341,Senlis,St-Pryvé St-Hilaire,0,2,2026-11-15,CDF
 46341,Rochefort,Juventus Papus,2,2,2026-11-15,CDF
 46341,Riom,Limonest,0,4,2026-11-15,CDF
 46341,Rc Chambery,Niort,2,2,2026-11-15,CDF
@@ -234,102 +224,105 @@ jour,domicile,exterieur,buts_dom,buts_ext,date,competition
 46341,Gobelins,RED Star FC 93,0,2,2026-11-15,CDF
 46341,OCPAM,Olympique Marcquois,2,0,2026-11-15,CDF
 46341,Pays Neslois,Furiani-Agliani,1,4,2026-11-15,CDF
+46341,Violaines,Us Vermelles,0,1,2026-11-15,CDF
+46341,Senlis,St-Pryvé St-Hilaire,0,2,2026-11-15,CDF
 46341,Us Montreuil-sur-mer,Loon-Plage,0,3,2026-11-15,CDF
 46341,Montigny,Pontarlier,0,5,2026-11-15,CDF
 46341,Metz Esap,Reipertswiller,0,1,2026-11-15,CDF
+46341,Yerres Crosne,Union Cosnoise,2,2,2026-11-15,CDF
 46341,Massay,Montlouis,2,2,2026-11-15,CDF
 46341,Marseille Endoume,Toulon,2,1,2026-11-15,CDF
 46341,Kellermann,Metz,1,0,2026-11-15,CDF
+46341,Tatinghem,Racing Colombes 92,1,2,2026-11-15,CDF
 46341,Fc 2 Rives 82,Trelissac,2,1,2026-11-15,CDF
 46341,Chatou,Les Ulis,0,0,2026-11-15,CDF
-46341,Tremblay,Maisons Alfort,2,0,2026-11-15,CDF
-46341,Vandœuvre,Epinal,0,3,2026-11-15,CDF
+46341,Talange,Baume Dames,2,0,2026-11-15,CDF
 46341,Veauche,Saint Paul En Jarez,1,3,2026-11-15,CDF
 46341,Verson,RC Calais,1,5,2026-11-15,CDF
-46341,Violaines,Us Vermelles,0,1,2026-11-15,CDF
-46341,Yerres Crosne,Union Cosnoise,2,2,2026-11-15,CDF
-46341,Tatinghem,Racing Colombes 92,1,2,2026-11-15,CDF
-46341,Perros-Louannec,Vannes,0,7,2026-11-15,CDF
+46341,Vandœuvre,Epinal,0,3,2026-11-15,CDF
+46341,Tremblay,Maisons Alfort,2,0,2026-11-15,CDF
+46341,Saint-Renan,Laval,1,2,2026-11-15,CDF
 46341,Sottevillais,Fecamp,0,0,2026-11-15,CDF
-46341,Atlas Paillade,Cannes,0,2,2026-11-15,CDF
+46341,Perros-Louannec,Vannes,0,7,2026-11-15,CDF
 46341,Rumilly Vallières,Saint-Étienne,1,2,2026-11-15,CDF
+46341,Atlas Paillade,Cannes,0,2,2026-11-15,CDF
 46341,Saint-pauloise,La Tamponnaise FC,1,2,2026-11-15,CDF
-46344,Utebo,Sabadell,0,3,2026-11-18,CDR
 46344,Portugalete,Real Unión,0,0,2026-11-18,CDR
+46344,Utebo,Sabadell,0,3,2026-11-18,CDR
 46344,Alcoyano,Mallorca,1,1,2026-11-18,CDR
 46344,Badajoz,Tenerife,2,5,2026-11-18,CDR
-46344,Deportiva Minera,FC Cartagena,1,1,2026-11-18,CDR
 46344,Reddis,Barakaldo,1,1,2026-11-18,CDR
+46344,Deportiva Minera,FC Cartagena,1,1,2026-11-18,CDR
 46346,Darmstadt,Heidenheim,3,1,2026-11-20,BL2
 46346,Bielefeld,Magdeburg,1,2,2026-11-20,BL2
 46346,FC Bayern München,1. FC Köln,1,1,2026-11-20,BL1
 46346,ES Troyes AC,Le Havre AC,3,1,2026-11-20,FL1
 46346,Athletic Club,RCD Espanyol de Barcelona,0,1,2026-11-20,PD
-46347,St Pauli,Bochum,2,0,2026-11-21,BL2
 46347,Wolfsburg,Holstein Kiel,3,0,2026-11-21,BL2
-46347,Nurnberg,Braunschweig,1,2,2026-11-21,BL2
 46347,Hannover,Greuther Furth,2,1,2026-11-21,BL2
+46347,Nurnberg,Braunschweig,1,2,2026-11-21,BL2
+46347,St Pauli,Bochum,2,0,2026-11-21,BL2
+46347,Manchester City FC,Fulham FC,1,1,2026-11-21,PL
 46347,Southampton FC,Derby County FC,2,0,2026-11-21,ELC
 46347,Norwich City FC,Cardiff City FC,2,1,2026-11-21,ELC
-46347,Manchester City FC,Fulham FC,1,1,2026-11-21,PL
 46347,Millwall FC,Queens Park Rangers FC,0,1,2026-11-21,ELC
 46347,Deportivo Alavés,RC Deportivo La Coruña,3,1,2026-11-21,PD
 46347,Como 1907,Cagliari Calcio,2,0,2026-11-21,SA
 46347,SS Lazio,US Lecce,3,0,2026-11-21,SA
+46347,Borussia Mönchengladbach,Borussia Dortmund,0,1,2026-11-21,BL1
 46347,SV 07 Elversberg,SC Freiburg,0,1,2026-11-21,BL1
+46347,1. FC Union Berlin,RB Leipzig,1,5,2026-11-21,BL1
 46347,Eintracht Frankfurt,TSG 1899 Hoffenheim,1,0,2026-11-21,BL1
 46347,Bayer 04 Leverkusen,SC Paderborn 07,4,0,2026-11-21,BL1
-46347,1. FC Union Berlin,RB Leipzig,1,5,2026-11-21,BL1
-46347,Borussia Mönchengladbach,Borussia Dortmund,0,1,2026-11-21,BL1
-46347,AFC Bournemouth,Nottingham Forest FC,2,0,2026-11-21,PL
 46347,Tottenham Hotspur FC,Ipswich Town FC,2,0,2026-11-21,PL
 46347,Coventry City FC,Crystal Palace FC,3,2,2026-11-21,PL
-46347,Sheffield United FC,Watford FC,4,0,2026-11-21,ELC
+46347,Wolverhampton Wanderers FC,Charlton Athletic FC,2,1,2026-11-21,ELC
+46347,AFC Bournemouth,Nottingham Forest FC,2,0,2026-11-21,PL
 46347,Bolton Wanderers FC,Portsmouth FC,1,1,2026-11-21,ELC
 46347,Swansea City AFC,West Bromwich Albion FC,2,2,2026-11-21,ELC
 46347,Middlesbrough FC,Bristol City FC,2,0,2026-11-21,ELC
 46347,Stoke City FC,Birmingham City FC,1,0,2026-11-21,ELC
 46347,Lincoln City FC,Wrexham AFC,0,1,2026-11-21,ELC
+46347,Sheffield United FC,Watford FC,4,0,2026-11-21,ELC
 46347,West Ham United FC,Preston North End FC,1,1,2026-11-21,ELC
-46347,Wolverhampton Wanderers FC,Charlton Athletic FC,2,1,2026-11-21,ELC
-46347,Chelsea FC,Leeds United FC,1,4,2026-11-21,PL
 46347,Aston Villa FC,Sunderland AFC,0,0,2026-11-21,PL
+46347,Chelsea FC,Leeds United FC,1,4,2026-11-21,PL
 46347,Rayo Vallecano de Madrid,Valencia CF,0,1,2026-11-21,PD
 46347,NEC,PSV,1,4,2026-11-21,DED
 46347,OGC Nice,Paris Saint-Germain FC,2,3,2026-11-21,FL1
 46347,Parma Calcio 1913,AS Roma,1,5,2026-11-21,SA
-46347,Newcastle United FC,Arsenal FC,2,2,2026-11-21,PL
 46347,FC Schalke 04,VfB Stuttgart,0,0,2026-11-21,BL1
+46347,Newcastle United FC,Arsenal FC,2,2,2026-11-21,PL
 46347,Sevilla FC,Real Betis Balompié,1,1,2026-11-21,PD
 46347,FC Utrecht,SC Cambuur-Leeuwarden,2,3,2026-11-21,DED
 46347,Feyenoord Rotterdam,SBV Excelsior,2,3,2026-11-21,DED
-46347,Racing Club de Lens,Toulouse FC,1,1,2026-11-21,FL1
-46347,Lille OSC,Olympique Lyonnais,0,1,2026-11-21,FL1
-46347,RC Strasbourg Alsace,Stade Brestois 29,0,1,2026-11-21,FL1
 46347,AS Monaco FC,AJ Auxerre,1,1,2026-11-21,FL1
 46347,SSC Napoli,Torino FC,1,0,2026-11-21,SA
-46347,Telstar 1963,PEC Zwolle,1,3,2026-11-21,DED
+46347,RC Strasbourg Alsace,Stade Brestois 29,0,1,2026-11-21,FL1
+46347,Lille OSC,Olympique Lyonnais,0,1,2026-11-21,FL1
+46347,Racing Club de Lens,Toulouse FC,1,1,2026-11-21,FL1
 46347,FC Groningen,SC Heerenveen,1,3,2026-11-21,DED
+46347,Telstar 1963,PEC Zwolle,1,3,2026-11-21,DED
 46347,Real Madrid CF,RC Celta de Vigo,2,1,2026-11-21,PD
 46348,FC Twente '65,Willem II Tilburg,2,1,2026-11-22,DED
 46348,Juventus FC,Venezia FC,4,0,2026-11-22,SA
-46348,Cottbus,Hertha,0,4,2026-11-22,BL2
-46348,Karlsruhe,Osnabruck,0,0,2026-11-22,BL2
 46348,Kaiserslautern,Dresden,2,2,2026-11-22,BL2
 46348,Burnley FC,Blackburn Rovers FC,2,2,2026-11-22,ELC
+46348,Karlsruhe,Osnabruck,0,0,2026-11-22,BL2
+46348,Cottbus,Hertha,0,4,2026-11-22,BL2
 46348,FC Barcelona,Villarreal CF,3,2,2026-11-22,PD
 46348,Sparta Rotterdam,AZ,1,5,2026-11-22,DED
 46348,AFC Ajax,ADO Den Haag,3,0,2026-11-22,DED
 46348,Bologna FC 1909,Udinese Calcio,1,1,2026-11-22,SA
 46348,Paris FC,Angers SCO,4,0,2026-11-22,FL1
-46348,Hull City AFC,Brighton & Hove Albion FC,2,0,2026-11-22,PL
 46348,US Sassuolo Calcio,Genoa CFC,0,2,2026-11-22,SA
+46348,Hull City AFC,Brighton & Hove Albion FC,2,0,2026-11-22,PL
 46348,FC Augsburg,1. FSV Mainz 05,3,1,2026-11-22,BL1
 46348,Real Racing Club de Santander,Real Sociedad de Fútbol,3,2,2026-11-22,PD
 46348,Go Ahead Eagles,Fortuna Sittard,0,1,2026-11-22,DED
 46348,FC Lorient,Stade Rennais FC 1901,1,1,2026-11-22,FL1
-46348,Liverpool FC,Manchester United FC,4,0,2026-11-22,PL
 46348,SV Werder Bremen,Hamburger SV,4,0,2026-11-22,BL1
+46348,Liverpool FC,Manchester United FC,4,0,2026-11-22,PL
 46348,AC Milan,Frosinone Calcio,5,1,2026-11-22,SA
 46348,CA Osasuna,Málaga CF,1,0,2026-11-22,PD
 46348,Olympique de Marseille,Le Mans FC,2,3,2026-11-22,FL1
@@ -338,101 +331,101 @@ jour,domicile,exterieur,buts_dom,buts_ext,date,competition
 46349,AC Monza,ACF Fiorentina,3,0,2026-11-23,SA
 46349,Brentford FC,Everton FC,4,0,2026-11-23,PL
 46349,Levante UD,Elche CF,1,1,2026-11-23,PD
-46350,FK Bodø/Glimt,LASK Linz,1,0,2026-11-24,CL
 46350,Galatasaray SK,Aston Villa FC,1,0,2026-11-24,CL
-46350,Cardiff City FC,Preston North End FC,0,4,2026-11-24,ELC
-46350,Sheffield United FC,Southampton FC,1,1,2026-11-24,ELC
-46350,Norwich City FC,Queens Park Rangers FC,1,1,2026-11-24,ELC
+46350,FK Bodø/Glimt,LASK Linz,1,0,2026-11-24,CL
 46350,Bristol City FC,Wrexham AFC,1,1,2026-11-24,ELC
-46350,Charlton Athletic FC,Lincoln City FC,4,0,2026-11-24,ELC
 46350,Portsmouth FC,West Ham United FC,1,0,2026-11-24,ELC
+46350,Norwich City FC,Queens Park Rangers FC,1,1,2026-11-24,ELC
 46350,Middlesbrough FC,Swansea City AFC,2,1,2026-11-24,ELC
-46350,RB Leipzig,Racing Club de Lens,3,1,2026-11-24,CL
-46350,Como 1907,PAE AEK,1,0,2026-11-24,CL
-46350,ŠK Slovan Bratislava,Real Betis Balompié,0,2,2026-11-24,CL
-46350,Feyenoord Rotterdam,FC Porto,0,1,2026-11-24,CL
-46350,Wolverhampton Wanderers FC,Derby County FC,3,0,2026-11-24,ELC
+46350,Sheffield United FC,Southampton FC,1,1,2026-11-24,ELC
+46350,Cardiff City FC,Preston North End FC,0,4,2026-11-24,ELC
+46350,Charlton Athletic FC,Lincoln City FC,4,0,2026-11-24,ELC
 46350,Arsenal FC,Borussia Dortmund,1,1,2026-11-24,CL
 46350,Manchester City FC,SSC Napoli,2,2,2026-11-24,CL
 46350,Real Madrid CF,PSV,5,1,2026-11-24,CL
-46351,Sabah FK,FC Barcelona,1,4,2026-11-25,CL
+46350,RB Leipzig,Racing Club de Lens,3,1,2026-11-24,CL
+46350,ŠK Slovan Bratislava,Real Betis Balompié,0,2,2026-11-24,CL
+46350,Feyenoord Rotterdam,FC Porto,0,1,2026-11-24,CL
+46350,Wolverhampton Wanderers FC,Derby County FC,3,0,2026-11-24,ELC
+46350,Como 1907,PAE AEK,1,0,2026-11-24,CL
 46351,SK Slavia Praha,Villarreal CF,0,1,2026-11-25,CL
-46351,Watford FC,Blackburn Rovers FC,0,1,2026-11-25,ELC
+46351,Sabah FK,FC Barcelona,1,4,2026-11-25,CL
 46351,Bolton Wanderers FC,West Bromwich Albion FC,1,3,2026-11-25,ELC
 46351,Burnley FC,Birmingham City FC,0,2,2026-11-25,ELC
-46351,Lille OSC,FC Bayern München,2,1,2026-11-25,CL
-46351,FC Internazionale Milano,VfB Stuttgart,2,0,2026-11-25,CL
-46351,Sporting Clube de Portugal,Manchester United FC,2,2,2026-11-25,CL
-46351,Paris Saint-Germain FC,AS Roma,2,2,2026-11-25,CL
+46351,Watford FC,Blackburn Rovers FC,0,1,2026-11-25,ELC
 46351,Stoke City FC,Millwall FC,2,1,2026-11-25,ELC
-46351,FK Shakhtar Donetsk,Fenerbahçe SK,0,1,2026-11-25,CL
-46351,Club Brugge KV,Liverpool FC,0,3,2026-11-25,CL
+46351,Sporting Clube de Portugal,Manchester United FC,2,2,2026-11-25,CL
+46351,FC Internazionale Milano,VfB Stuttgart,2,0,2026-11-25,CL
 46351,Club Atlético de Madrid,Viking FK,2,0,2026-11-25,CL
-46353,Bochum,Darmstadt,2,0,2026-11-27,BL2
+46351,Paris Saint-Germain FC,AS Roma,2,2,2026-11-25,CL
+46351,Club Brugge KV,Liverpool FC,0,3,2026-11-25,CL
+46351,Lille OSC,FC Bayern München,2,1,2026-11-25,CL
+46351,FK Shakhtar Donetsk,Fenerbahçe SK,0,1,2026-11-25,CL
 46353,Heidenheim,Nurnberg,3,1,2026-11-27,BL2
+46353,Bochum,Darmstadt,2,0,2026-11-27,BL2
 46353,Cannes,Le Puy Foot,1,1,2026-11-27,CDF
-46353,FC Groningen,Willem II Tilburg,1,1,2026-11-27,DED
 46353,Le Pays du Valois,Valenciennes,1,2,2026-11-27,CDF
+46353,FC Groningen,Willem II Tilburg,1,1,2026-11-27,DED
 46353,Saint-Omer,Caen,1,0,2026-11-27,CDF
 46353,SV Werder Bremen,Borussia Mönchengladbach,3,3,2026-11-27,BL1
-46353,Venezia FC,Bologna FC 1909,0,0,2026-11-27,SA
 46353,Stade Brestois 29,Paris FC,1,0,2026-11-27,FL1
-46353,Southampton FC,Middlesbrough FC,2,0,2026-11-27,ELC
+46353,Venezia FC,Bologna FC 1909,0,0,2026-11-27,SA
 46353,Levante UD,Real Racing Club de Santander,1,3,2026-11-27,PD
 46353,Nottingham Forest FC,Chelsea FC,3,2,2026-11-27,PL
+46353,Southampton FC,Middlesbrough FC,2,0,2026-11-27,ELC
 46353,CS Marítimo,CD Nacional,1,2,2026-11-27,PPL
-46354,Dresden,St Pauli,2,1,2026-11-28,BL2
-46354,Hertha,Karlsruhe,4,0,2026-11-28,BL2
 46354,Holstein Kiel,Kaiserslautern,3,0,2026-11-28,BL2
 46354,Osnabruck,Hannover,0,1,2026-11-28,BL2
-46354,OCPAM,Reims,0,2,2026-11-28,CDF
-46354,Fc 2 Rives 82,Versailles,0,1,2026-11-28,CDF
-46354,Preston North End FC,Norwich City FC,1,1,2026-11-28,ELC
+46354,Hertha,Karlsruhe,4,0,2026-11-28,BL2
+46354,Dresden,St Pauli,2,1,2026-11-28,BL2
 46354,Lincoln City FC,Wolverhampton Wanderers FC,0,0,2026-11-28,ELC
+46354,Preston North End FC,Norwich City FC,1,1,2026-11-28,ELC
+46354,Fc 2 Rives 82,Versailles,0,1,2026-11-28,CDF
+46354,OCPAM,Reims,0,2,2026-11-28,CDF
 46354,Blackburn Rovers FC,Charlton Athletic FC,1,0,2026-11-28,ELC
-46354,Tremblay,RED Star FC 93,0,1,2026-11-28,CDF
-46354,Real Betis Balompié,Rayo Vallecano de Madrid,0,1,2026-11-28,PD
 46354,Young Africans,MC Alger,0,1,2026-11-28,CAFCL
+46354,Real Betis Balompié,Rayo Vallecano de Madrid,0,1,2026-11-28,PD
+46354,Tremblay,RED Star FC 93,0,1,2026-11-28,CDF
+46354,Pontarlier,Siroco Les Abymes,6,1,2026-11-28,CDF
 46354,Frosinone Calcio,Parma Calcio 1913,3,0,2026-11-28,SA
 46354,Epinal,Amiens,2,0,2026-11-28,CDF
-46354,Pontarlier,Siroco Les Abymes,6,1,2026-11-28,CDF
-46354,1. FC Köln,SV 07 Elversberg,5,0,2026-11-28,BL1
-46354,SC Paderborn 07,FC Schalke 04,8,1,2026-11-28,BL1
 46354,Hamburger SV,FC Bayern München,0,0,2026-11-28,BL1
 46354,1. FSV Mainz 05,1. FC Union Berlin,2,1,2026-11-28,BL1
-46354,West Bromwich Albion FC,Bristol City FC,1,0,2026-11-28,ELC
+46354,1. FC Köln,SV 07 Elversberg,5,0,2026-11-28,BL1
+46354,SC Paderborn 07,FC Schalke 04,8,1,2026-11-28,BL1
+46354,Queens Park Rangers FC,Sheffield United FC,1,1,2026-11-28,ELC
 46354,West Ham United FC,Stoke City FC,1,0,2026-11-28,ELC
 46354,Derby County FC,Watford FC,0,0,2026-11-28,ELC
+46354,West Bromwich Albion FC,Bristol City FC,1,0,2026-11-28,ELC
+46354,Wrexham AFC,Portsmouth FC,1,0,2026-11-28,ELC
+46354,Manchester United FC,Brentford FC,0,4,2026-11-28,PL
 46354,Birmingham City FC,Bolton Wanderers FC,2,4,2026-11-28,ELC
 46354,Millwall FC,Burnley FC,0,1,2026-11-28,ELC
 46354,Leeds United FC,Coventry City FC,3,0,2026-11-28,PL
 46354,Bayonne,Club Franciscain,2,0,2026-11-28,CDF
-46354,Wrexham AFC,Portsmouth FC,1,0,2026-11-28,ELC
-46354,Manchester United FC,Brentford FC,0,4,2026-11-28,PL
-46354,Queens Park Rangers FC,Sheffield United FC,1,1,2026-11-28,ELC
 46354,Málaga CF,Athletic Club,3,4,2026-11-28,PD
+46354,SBV Excelsior,Telstar 1963,1,0,2026-11-28,DED
 46354,FC Arouca,Rio Ave FC,0,0,2026-11-28,PPL
 46354,Moreirense FC,CD Santa Clara,0,2,2026-11-28,PPL
-46354,SBV Excelsior,Telstar 1963,1,0,2026-11-28,DED
 46354,Al Assiouty Sport,Maghreb de Fès,2,0,2026-11-28,CAFCL
-46354,Loon-Plage,Racing Colombes 92,1,4,2026-11-28,CDF
-46354,Feurs,Annecy,2,3,2026-11-28,CDF
-46354,Reipertswiller,Sundhoffen,6,1,2026-11-28,CDF
-46354,ES Tunis,Wiliete,3,0,2026-11-28,CAFCL
-46354,Zamalek SC,Club Africain,1,0,2026-11-28,CAFCL
-46354,Union Cosnoise,Sedan,3,1,2026-11-28,CDF
 46354,La Roche VF,Châteaubriant,0,0,2026-11-28,CDF
+46354,Zamalek SC,Club Africain,1,0,2026-11-28,CAFCL
+46354,Reipertswiller,Sundhoffen,6,1,2026-11-28,CDF
+46354,Loon-Plage,Racing Colombes 92,1,4,2026-11-28,CDF
+46354,Union Cosnoise,Sedan,3,1,2026-11-28,CDF
+46354,ES Tunis,Wiliete,3,0,2026-11-28,CAFCL
+46354,Feurs,Annecy,2,3,2026-11-28,CDF
 46354,Angers SCO,Racing Club de Lens,2,5,2026-11-28,FL1
-46354,FC Chambly Oise,Avranches,1,0,2026-11-28,CDF
-46354,Torino FC,SS Lazio,1,2,2026-11-28,SA
 46354,Bourg-en-bresse 01,Thionville Lusitanos,3,0,2026-11-28,CDF
-46354,Le Poiré sur Vie,Sablé,3,5,2026-11-28,CDF
+46354,FC Chambly Oise,Avranches,1,0,2026-11-28,CDF
 46354,Saint-Pierre Milizac,Stade Pontivy,3,2,2026-11-28,CDF
+46354,Torino FC,SS Lazio,1,2,2026-11-28,SA
+46354,Us Vermelles,Thaon,0,2,2026-11-28,CDF
 46354,Nimes,Grenoble,1,0,2026-11-28,CDF
 46354,St-Pryvé St-Hilaire,Selongey,3,0,2026-11-28,CDF
+46354,Le Poiré sur Vie,Sablé,3,5,2026-11-28,CDF
 46354,Sottevillais,Quevilly,1,3,2026-11-28,CDF
 46354,St Ouen l'Aumône,RC Calais,2,1,2026-11-28,CDF
-46354,Us Vermelles,Thaon,0,2,2026-11-28,CDF
 46354,Ipswich Town FC,Aston Villa FC,2,2,2026-11-28,PL
 46354,Elche CF,Club Atlético de Madrid,2,3,2026-11-28,PD
 46354,VfB Stuttgart,Eintracht Frankfurt,2,2,2026-11-28,BL1
@@ -451,11 +444,11 @@ jour,domicile,exterieur,buts_dom,buts_ext,date,competition
 46354,Etoile Matoury,Fleury 91,2,6,2026-11-28,CDF
 46354,Vannes,Concarneau,1,4,2026-11-28,CDF
 46354,Renaissance Berkane,Colombe,4,1,2026-11-28,CAFCL
-46354,Le Mans FC,Lille OSC,2,1,2026-11-28,FL1
-46354,FC Internazionale Milano,Genoa CFC,4,0,2026-11-28,SA
 46354,Paris Saint-Germain FC,FC Lorient,2,0,2026-11-28,FL1
-46354,Le Havre AC,RC Strasbourg Alsace,1,3,2026-11-28,FL1
 46354,OGC Nice,ES Troyes AC,4,1,2026-11-28,FL1
+46354,Le Havre AC,RC Strasbourg Alsace,1,3,2026-11-28,FL1
+46354,FC Internazionale Milano,Genoa CFC,4,0,2026-11-28,SA
+46354,Le Mans FC,Lille OSC,2,1,2026-11-28,FL1
 46354,SC Cambuur-Leeuwarden,Sparta Rotterdam,2,2,2026-11-28,DED
 46354,Real Madrid CF,Deportivo Alavés,1,2,2026-11-28,PD
 46354,Vitória SC,CF Estrela da Amadora,1,1,2026-11-28,PPL
@@ -463,28 +456,28 @@ jour,domicile,exterieur,buts_dom,buts_ext,date,competition
 46355,Udinese Calcio,ACF Fiorentina,1,0,2026-11-29,SA
 46355,La Tamponnaise FC,Angoulême,2,1,2026-11-29,CDF
 46355,Greuther Furth,Bielefeld,0,0,2026-11-29,BL2
-46355,Braunschweig,Wolfsburg,1,1,2026-11-29,BL2
-46355,Magdeburg,Cottbus,2,1,2026-11-29,BL2
 46355,Everton FC,Liverpool FC,1,1,2026-11-29,PL
 46355,Swansea City AFC,Cardiff City FC,3,0,2026-11-29,ELC
-46355,Les Ulis,Linas-Montlhery,1,0,2026-11-29,CDF
+46355,Braunschweig,Wolfsburg,1,1,2026-11-29,BL2
+46355,Magdeburg,Cottbus,2,1,2026-11-29,BL2
+46355,Talange,Oberlauterbach,0,4,2026-11-29,CDF
 46355,Saint Paul En Jarez,Chassieu Décines,1,0,2026-11-29,CDF
 46355,Rochefort,Stade Bordelais,1,4,2026-11-29,CDF
-46355,Talange,Oberlauterbach,0,4,2026-11-29,CDF
+46355,Les Ulis,Linas-Montlhery,1,0,2026-11-29,CDF
 46355,Rc Chambery,Anglet Genets,0,3,2026-11-29,CDF
+46355,Simba,Orlando Pirates,2,2,2026-11-29,CAFCL
 46355,Kellermann,Sochaux,0,0,2026-11-29,CDF
 46355,Valencia CF,CA Osasuna,1,1,2026-11-29,PD
-46355,Simba,Orlando Pirates,2,2,2026-11-29,CAFCL
 46355,Fortuna Sittard,SC Heerenveen,1,2,2026-11-29,DED
 46355,Feyenoord Rotterdam,AFC Ajax,1,1,2026-11-29,DED
-46355,AJ Auxerre,Olympique de Marseille,0,2,2026-11-29,FL1
-46355,Marseille Endoume,Fréjus St-Raphaël,2,1,2026-11-29,CDF
-46355,Limonest,Hauts Lyonnais,2,1,2026-11-29,CDF
 46355,Biesheim,Racing Besançon,0,0,2026-11-29,CDF
 46355,US Sassuolo Calcio,SSC Napoli,0,0,2026-11-29,SA
-46355,Sunderland AFC,Tottenham Hotspur FC,0,2,2026-11-29,PL
-46355,Crystal Palace FC,Hull City AFC,2,3,2026-11-29,PL
+46355,Limonest,Hauts Lyonnais,2,1,2026-11-29,CDF
+46355,Marseille Endoume,Fréjus St-Raphaël,2,1,2026-11-29,CDF
+46355,AJ Auxerre,Olympique de Marseille,0,2,2026-11-29,FL1
 46355,Brighton & Hove Albion FC,Newcastle United FC,0,1,2026-11-29,PL
+46355,Crystal Palace FC,Hull City AFC,2,3,2026-11-29,PL
+46355,Sunderland AFC,Tottenham Hotspur FC,0,2,2026-11-29,PL
 46355,Fulham FC,AFC Bournemouth,1,2,2026-11-29,PL
 46355,SC Freiburg,RB Leipzig,2,2,2026-11-29,BL1
 46355,Nantes,Nueillaubiers,3,1,2026-11-29,CDF
@@ -492,16 +485,16 @@ jour,domicile,exterieur,buts_dom,buts_ext,date,competition
 46355,PEC Zwolle,AZ,1,1,2026-11-29,DED
 46355,Petro de Luanda,Nouadhibou,0,0,2026-11-29,CAFCL
 46355,Toulouse FC,Stade Rennais FC 1901,3,2,2026-11-29,FL1
-46355,Arsenal FC,Manchester City FC,2,2,2026-11-29,PL
 46355,TSG 1899 Hoffenheim,FC Augsburg,0,4,2026-11-29,BL1
+46355,Arsenal FC,Manchester City FC,2,2,2026-11-29,PL
 46355,AS Roma,AC Monza,4,0,2026-11-29,SA
 46355,RC Celta de Vigo,Villarreal CF,1,2,2026-11-29,PD
 46355,Gil Vicente FC,GD Estoril Praia,4,1,2026-11-29,PPL
 46355,Borussia Dortmund,Bayer 04 Leverkusen,1,2,2026-11-29,BL1
-46355,Al Hilal Omdurman,Horoya,0,0,2026-11-29,CAFCL
 46355,NEC,FC Twente '65,0,1,2026-11-29,DED
-46355,Como 1907,Juventus FC,3,0,2026-11-29,SA
+46355,Al Hilal Omdurman,Horoya,0,0,2026-11-29,CAFCL
 46355,Olympique Lyonnais,AS Monaco FC,1,3,2026-11-29,FL1
+46355,Como 1907,Juventus FC,3,0,2026-11-29,SA
 46355,Real Sociedad de Fútbol,Sevilla FC,2,4,2026-11-29,PD
 46355,FC Porto,Sporting Clube de Portugal,2,0,2026-11-29,PPL
 46356,US Lecce,Atalanta BC,1,2,2026-11-30,SA
@@ -518,10 +511,10 @@ jour,domicile,exterieur,buts_dom,buts_ext,date,competition
 46357,Albacete,Las Palmas,2,1,2026-12-01,CDR
 46357,Bayern Munich,Hertha Berlin,6,1,2026-12-01,DFB
 46357,Borussia Mönchengladbach,SV Darmstadt 98,1,2,2026-12-01,DFB
-46357,FC Cartagena,Elche,3,3,2026-12-01,CDR
 46357,Coventry City FC,Ipswich Town FC,2,0,2026-12-01,PL
 46357,Gimnástica Torrelavega,Alavés,0,2,2026-12-01,CDR
 46357,Numancia,Athletic Club,0,2,2026-12-01,CDR
+46357,FC Cartagena,Elche,3,3,2026-12-01,CDR
 46357,Europa Fc,Rayo Vallecano,4,4,2026-12-01,CDR
 46357,Extremadura 1924,Real Betis,1,3,2026-12-01,CDR
 46358,Bayer Leverkusen,RB Leipzig,4,4,2026-12-02,DFB
@@ -530,140 +523,140 @@ jour,domicile,exterieur,buts_dom,buts_ext,date,competition
 46358,Portugalete,Deportivo La Coruña,2,3,2026-12-02,CDR
 46358,Sant Andreu,Eibar,3,0,2026-12-02,CDR
 46358,Real Sociedad de Fútbol,Real Madrid CF,0,4,2026-12-02,PD
-46358,Eldense,Tenerife,1,2,2026-12-02,CDR
+46358,Cultural Leonesa,Castellón,0,4,2026-12-02,CDR
 46358,Almería,Granada CF,0,2,2026-12-02,CDR
 46358,Zamora,Valladolid,0,0,2026-12-02,CDR
 46358,Sabadell,Sporting Gijón,0,3,2026-12-02,CDR
 46358,Mirandes,Leganes,4,4,2026-12-02,CDR
-46358,Cultural Leonesa,Castellón,0,4,2026-12-02,CDR
-46358,Manchester City FC,Leeds United FC,2,0,2026-12-02,PL
+46358,Eldense,Tenerife,1,2,2026-12-02,CDR
 46358,Chelsea FC,Crystal Palace FC,2,1,2026-12-02,PL
-46358,Liverpool FC,Sunderland AFC,2,1,2026-12-02,PL
+46358,Manchester City FC,Leeds United FC,2,0,2026-12-02,PL
 46358,Hull City AFC,Nottingham Forest FC,1,1,2026-12-02,PL
-46358,Eintracht Frankfurt,Borussia Dortmund,5,2,2026-12-02,DFB
+46358,Liverpool FC,Sunderland AFC,2,1,2026-12-02,PL
 46358,VfL Bochum,FC Augsburg,1,2,2026-12-02,DFB
+46358,Eintracht Frankfurt,Borussia Dortmund,5,2,2026-12-02,DFB
 46358,Sestao River,Villarreal,1,2,2026-12-02,CDR
 46358,Rayo Majadahonda,Mallorca,1,1,2026-12-02,CDR
 46358,Arosa,Celta de Vigo,1,0,2026-12-02,CDR
-46358,AFC Bournemouth,Brighton & Hove Albion FC,0,0,2026-12-02,PL
+46358,Aston Villa FC,Everton FC,2,1,2026-12-02,PL
 46358,Brentford FC,Arsenal FC,1,1,2026-12-02,PL
 46358,Newcastle United FC,Manchester United FC,2,1,2026-12-02,PL
-46358,Aston Villa FC,Everton FC,2,1,2026-12-02,PL
+46358,AFC Bournemouth,Brighton & Hove Albion FC,0,0,2026-12-02,PL
 46358,FC Barcelona,Club Atlético de Madrid,2,1,2026-12-02,PD
 46359,Real Ávila,Getafe,1,0,2026-12-03,CDR
 46359,Atlético Paso,Sevilla FC,1,8,2026-12-03,CDR
+46359,Amorebieta,Osasuna,0,3,2026-12-03,CDR
 46359,Zaragoza,Burgos,5,0,2026-12-03,CDR
 46359,Real Jaén,Valencia,0,2,2026-12-03,CDR
 46359,CD Coria,Malaga,0,2,2026-12-03,CDR
-46359,Amorebieta,Osasuna,0,3,2026-12-03,CDR
 46359,Tottenham Hotspur FC,Fulham FC,1,1,2026-12-03,PL
-46360,Bielefeld,Dresden,0,0,2026-12-04,BL2
 46360,Cottbus,Osnabruck,2,1,2026-12-04,BL2
-46360,MC Alger,Zamalek SC,0,1,2026-12-04,CAFCL
+46360,Bielefeld,Dresden,0,0,2026-12-04,BL2
 46360,Telstar 1963,FC Groningen,1,1,2026-12-04,DED
+46360,MC Alger,Zamalek SC,0,1,2026-12-04,CAFCL
 46360,Wimborne Town,Bradford,0,2,2026-12-04,FAC
 46360,FC Bayern München,SC Paderborn 07,1,0,2026-12-04,BL1
-46360,Wycombe,Milton Keynes Dons,0,2,2026-12-04,FAC
 46360,Bologna FC 1909,AS Roma,1,0,2026-12-04,SA
 46360,Toulouse FC,Paris Saint-Germain FC,0,2,2026-12-04,FL1
+46360,Wycombe,Milton Keynes Dons,0,2,2026-12-04,FAC
 46360,Sheffield United FC,West Ham United FC,1,1,2026-12-04,ELC
 46360,Deportivo Alavés,RCD Espanyol de Barcelona,2,2,2026-12-04,PD
 46360,Sporting Clube de Portugal,CS Marítimo,3,2,2026-12-04,PPL
-46361,Nurnberg,Bochum,1,3,2026-12-05,BL2
-46361,Karlsruhe,Holstein Kiel,0,1,2026-12-05,BL2
 46361,Kaiserslautern,Greuther Furth,3,2,2026-12-05,BL2
+46361,Karlsruhe,Holstein Kiel,0,1,2026-12-05,BL2
+46361,Nurnberg,Bochum,1,3,2026-12-05,BL2
 46361,Hannover,Hertha,3,3,2026-12-05,BL2
+46361,Middlesbrough FC,Derby County FC,1,1,2026-12-05,ELC
 46361,Watford FC,Millwall FC,1,2,2026-12-05,ELC
+46361,Chelsea FC,Liverpool FC,3,0,2026-12-05,PL
 46361,Bolton Wanderers FC,Blackburn Rovers FC,3,1,2026-12-05,ELC
 46361,Bristol City FC,Swansea City AFC,2,4,2026-12-05,ELC
-46361,Chelsea FC,Liverpool FC,3,0,2026-12-05,PL
-46361,Middlesbrough FC,Derby County FC,1,1,2026-12-05,ELC
 46361,Orlando Pirates,Renaissance Berkane,0,0,2026-12-05,CAFCL
 46361,Real Racing Club de Santander,RC Deportivo La Coruña,1,2,2026-12-05,PD
 46361,AC Monza,Como 1907,2,0,2026-12-05,SA
-46361,SC Freiburg,TSG 1899 Hoffenheim,1,1,2026-12-05,BL1
-46361,FC Augsburg,1. FC Köln,2,0,2026-12-05,BL1
-46361,RB Leipzig,1. FSV Mainz 05,1,3,2026-12-05,BL1
-46361,1. FC Union Berlin,Hamburger SV,1,2,2026-12-05,BL1
 46361,Bayer 04 Leverkusen,Borussia Mönchengladbach,3,1,2026-12-05,BL1
+46361,FC Augsburg,1. FC Köln,2,0,2026-12-05,BL1
+46361,1. FC Union Berlin,Hamburger SV,1,2,2026-12-05,BL1
+46361,SC Freiburg,TSG 1899 Hoffenheim,1,1,2026-12-05,BL1
+46361,RB Leipzig,1. FSV Mainz 05,1,3,2026-12-05,BL1
+46361,Aston Villa FC,Crystal Palace FC,3,3,2026-12-05,PL
 46361,Port Vale,Leyton Orient,2,2,2026-12-05,FAC
-46361,Colchester,Mansfield Town FC,0,1,2026-12-05,FAC
-46361,Leeds United FC,Ipswich Town FC,2,1,2026-12-05,PL
+46361,Reading FC,Stockport County,2,1,2026-12-05,FAC
+46361,AFC Bournemouth,Hull City AFC,0,2,2026-12-05,PL
+46361,Wigan,Barnsley,2,1,2026-12-05,FAC
 46361,Exeter City,Stevenage,3,1,2026-12-05,FAC
 46361,Grimsby,Oldham,3,2,2026-12-05,FAC
-46361,AFC Bournemouth,Hull City AFC,0,2,2026-12-05,PL
-46361,Reading FC,Stockport County,2,1,2026-12-05,FAC
 46361,Chesterfield,Cheltenham,3,1,2026-12-05,FAC
-46361,Aston Villa FC,Crystal Palace FC,3,3,2026-12-05,PL
+46361,Shrewsbury,Burton Albion,3,2,2026-12-05,FAC
+46361,Leeds United FC,Ipswich Town FC,2,1,2026-12-05,PL
+46361,Colchester,Mansfield Town FC,0,1,2026-12-05,FAC
+46361,Cardiff City FC,Lincoln City FC,3,2,2026-12-05,ELC
+46361,Portsmouth FC,West Bromwich Albion FC,0,2,2026-12-05,ELC
+46361,Charlton Athletic FC,Birmingham City FC,2,1,2026-12-05,ELC
 46361,Rochdale,Newport County AFC,2,2,2026-12-05,FAC
 46361,Rotherham United,Bristol Rovers,3,0,2026-12-05,FAC
-46361,Shrewsbury,Burton Albion,3,2,2026-12-05,FAC
-46361,Wigan,Barnsley,2,1,2026-12-05,FAC
-46361,York,Carlisle,6,2,2026-12-05,FAC
-46361,Portsmouth FC,West Bromwich Albion FC,0,2,2026-12-05,ELC
-46361,Cardiff City FC,Lincoln City FC,3,2,2026-12-05,ELC
 46361,Stoke City FC,Queens Park Rangers FC,1,0,2026-12-05,ELC
-46361,Norwich City FC,Wrexham AFC,1,1,2026-12-05,ELC
-46361,Charlton Athletic FC,Birmingham City FC,2,1,2026-12-05,ELC
 46361,Wolverhampton Wanderers FC,Southampton FC,4,1,2026-12-05,ELC
+46361,Norwich City FC,Wrexham AFC,1,1,2026-12-05,ELC
+46361,York,Carlisle,6,2,2026-12-05,FAC
 46361,Rayo Vallecano de Madrid,Levante UD,2,1,2026-12-05,PD
-46361,Willem II Tilburg,Feyenoord Rotterdam,1,0,2026-12-05,DED
 46361,CD Nacional,Sport Lisboa e Benfica,0,4,2026-12-05,PPL
+46361,Willem II Tilburg,Feyenoord Rotterdam,1,0,2026-12-05,DED
 46361,Club Africain,Young Africans,1,0,2026-12-05,CAFCL
 46361,Lille OSC,AJ Auxerre,1,1,2026-12-05,FL1
 46361,Manchester United FC,Coventry City FC,3,1,2026-12-05,PL
 46361,Frosinone Calcio,FC Internazionale Milano,4,4,2026-12-05,SA
 46361,Dover,Leicester,0,5,2026-12-05,FAC
-46361,Nottingham Forest FC,Brighton & Hove Albion FC,0,0,2026-12-05,PL
 46361,Villarreal CF,Real Sociedad de Fútbol,3,1,2026-12-05,PD
 46361,Eintracht Frankfurt,SV Werder Bremen,2,1,2026-12-05,BL1
+46361,Nottingham Forest FC,Brighton & Hove Albion FC,0,0,2026-12-05,PL
 46361,Sparta Rotterdam,NEC,0,3,2026-12-05,DED
 46361,CD Santa Clara,FC Porto,2,2,2026-12-05,PPL
 46361,Maghreb de Fès,Al Hilal Omdurman,2,2,2026-12-05,CAFCL
 46361,AZ,PSV,1,2,2026-12-05,DED
-46361,Paris FC,Le Mans FC,0,0,2026-12-05,FL1
-46361,Racing Club de Lens,Le Havre AC,0,1,2026-12-05,FL1
-46361,SSC Napoli,US Lecce,0,1,2026-12-05,SA
 46361,AS Monaco FC,Angers SCO,2,1,2026-12-05,FL1
+46361,SSC Napoli,US Lecce,0,1,2026-12-05,SA
+46361,Racing Club de Lens,Le Havre AC,0,1,2026-12-05,FL1
+46361,Paris FC,Le Mans FC,0,0,2026-12-05,FL1
 46361,RC Strasbourg Alsace,FC Lorient,0,2,2026-12-05,FL1
-46361,Fortuna Sittard,PEC Zwolle,0,0,2026-12-05,DED
 46361,Brentford FC,Manchester City FC,1,1,2026-12-05,PL
 46361,FC Barcelona,RC Celta de Vigo,4,1,2026-12-05,PD
+46361,Fortuna Sittard,PEC Zwolle,0,0,2026-12-05,DED
 46361,Barrow,Kidderminster Harriers,3,3,2026-12-05,FAC
 46361,Sporting Clube de Braga,FC Arouca,3,2,2026-12-05,PPL
 46362,SC Heerenveen,SC Cambuur-Leeuwarden,2,1,2026-12-06,DED
 46362,Genoa CFC,Torino FC,2,2,2026-12-06,SA
-46362,Burnley FC,Preston North End FC,1,1,2026-12-06,ELC
+46362,Darmstadt,Braunschweig,1,0,2026-12-06,BL2
 46362,St Pauli,Heidenheim,2,1,2026-12-06,BL2
 46362,Wolfsburg,Magdeburg,0,3,2026-12-06,BL2
-46362,Darmstadt,Braunschweig,1,0,2026-12-06,BL2
+46362,Burnley FC,Preston North End FC,1,1,2026-12-06,ELC
 46362,Salisbury,Blackpool,0,3,2026-12-06,FAC
 46362,CA Osasuna,Elche CF,2,0,2026-12-06,PD
-46362,Go Ahead Eagles,FC Twente '65,3,2,2026-12-06,DED
 46362,AFC Ajax,FC Utrecht,4,0,2026-12-06,DED
+46362,Go Ahead Eagles,FC Twente '65,3,2,2026-12-06,DED
+46362,SS Lazio,Atalanta BC,2,2,2026-12-06,SA
+46362,Newcastle United FC,Sunderland AFC,0,1,2026-12-06,PL
 46362,ES Troyes AC,Olympique Lyonnais,1,2,2026-12-06,FL1
 46362,Everton FC,Fulham FC,2,2,2026-12-06,PL
-46362,Newcastle United FC,Sunderland AFC,0,1,2026-12-06,PL
-46362,SS Lazio,Atalanta BC,2,2,2026-12-06,SA
-46362,AFC Fylde,Luton,2,4,2026-12-06,FAC
 46362,FC Schalke 04,Borussia Dortmund,0,1,2026-12-06,BL1
+46362,AFC Fylde,Luton,2,4,2026-12-06,FAC
 46362,Crewe,Plymouth,2,2,2026-12-06,FAC
 46362,Athletic Club,Real Madrid CF,1,1,2026-12-06,PD
-46362,CF Estrela da Amadora,Gil Vicente FC,1,0,2026-12-06,PPL
 46362,Rio Ave FC,Casa Pia AC,2,2,2026-12-06,PPL
+46362,CF Estrela da Amadora,Gil Vicente FC,1,0,2026-12-06,PPL
+46362,Colombe,Simba,0,0,2026-12-06,CAFCL
 46362,Wiliete,Petro de Luanda,1,2,2026-12-06,CAFCL
 46362,Horoya,Al Assiouty Sport,0,3,2026-12-06,CAFCL
-46362,Colombe,Simba,0,0,2026-12-06,CAFCL
 46362,Stade Rennais FC 1901,Stade Brestois 29,4,3,2026-12-06,FL1
-46362,Tottenham Hotspur FC,Arsenal FC,1,1,2026-12-06,PL
 46362,SV 07 Elversberg,VfB Stuttgart,5,2,2026-12-06,BL1
+46362,Tottenham Hotspur FC,Arsenal FC,1,1,2026-12-06,PL
 46362,Juventus FC,Udinese Calcio,4,0,2026-12-06,SA
 46362,Plymouth Parkway,Barnet,0,0,2026-12-06,FAC
 46362,Getafe CF,Valencia CF,0,3,2026-12-06,PD
 46362,GD Estoril Praia,Vitória SC,0,0,2026-12-06,PPL
 46362,Nouadhibou,ES Tunis,1,3,2026-12-06,CAFCL
-46362,AC Milan,Parma Calcio 1913,1,0,2026-12-06,SA
 46362,Olympique de Marseille,OGC Nice,1,0,2026-12-06,FL1
+46362,AC Milan,Parma Calcio 1913,1,0,2026-12-06,SA
 46362,Club Atlético de Madrid,Real Betis Balompié,5,6,2026-12-06,PD
 46362,FC Famalicão,Académico de Viseu FC,3,1,2026-12-06,PPL
 46363,Venezia FC,US Sassuolo Calcio,2,1,2026-12-07,SA
@@ -673,37 +666,37 @@ jour,domicile,exterieur,buts_dom,buts_ext,date,competition
 46363,FC Alverca,Moreirense FC,4,2,2026-12-07,PPL
 46364,Viking FK,Feyenoord Rotterdam,3,2,2026-12-08,CL
 46364,Villarreal CF,Sabah FK,4,2,2026-12-08,CL
-46364,Blackburn Rovers FC,Norwich City FC,2,2,2026-12-08,ELC
-46364,West Bromwich Albion FC,Cardiff City FC,1,1,2026-12-08,ELC
 46364,Wrexham AFC,Charlton Athletic FC,2,0,2026-12-08,ELC
-46364,Millwall FC,Sheffield United FC,2,2,2026-12-08,ELC
+46364,West Bromwich Albion FC,Cardiff City FC,1,1,2026-12-08,ELC
+46364,Blackburn Rovers FC,Norwich City FC,2,2,2026-12-08,ELC
 46364,Swansea City AFC,Bolton Wanderers FC,1,2,2026-12-08,ELC
+46364,Millwall FC,Sheffield United FC,2,2,2026-12-08,ELC
 46364,Queens Park Rangers FC,Wolverhampton Wanderers FC,0,1,2026-12-08,ELC
-46364,FC Bayern München,SK Slavia Praha,3,5,2026-12-08,CL
-46364,PAE AEK,Galatasaray SK,3,3,2026-12-08,CL
-46364,Birmingham City FC,Watford FC,3,3,2026-12-08,ELC
-46364,West Ham United FC,Middlesbrough FC,0,2,2026-12-08,ELC
-46364,FC Barcelona,Manchester City FC,2,1,2026-12-08,CL
-46364,Aston Villa FC,Paris Saint-Germain FC,1,1,2026-12-08,CL
-46364,Manchester United FC,RB Leipzig,1,1,2026-12-08,CL
 46364,AS Roma,Sporting Clube de Portugal,0,0,2026-12-08,CL
+46364,West Ham United FC,Middlesbrough FC,0,2,2026-12-08,ELC
+46364,Birmingham City FC,Watford FC,3,3,2026-12-08,ELC
 46364,SSC Napoli,Club Brugge KV,2,1,2026-12-08,CL
+46364,FC Bayern München,SK Slavia Praha,3,5,2026-12-08,CL
+46364,Aston Villa FC,Paris Saint-Germain FC,1,1,2026-12-08,CL
+46364,FC Barcelona,Manchester City FC,2,1,2026-12-08,CL
+46364,PAE AEK,Galatasaray SK,3,3,2026-12-08,CL
+46364,Manchester United FC,RB Leipzig,1,1,2026-12-08,CL
 46365,Real Betis Balompié,Como 1907,0,0,2026-12-09,CL
 46365,ŠK Slovan Bratislava,FK Shakhtar Donetsk,0,3,2026-12-09,CL
 46365,Rayo Vallecano de Madrid,Athletic Club,0,5,2026-12-09,PD
 46365,Derby County FC,Bristol City FC,3,0,2026-12-09,ELC
-46365,Preston North End FC,Portsmouth FC,0,1,2026-12-09,ELC
 46365,Lincoln City FC,Stoke City FC,2,0,2026-12-09,ELC
-46365,Racing Club de Lens,FK Bodø/Glimt,4,0,2026-12-09,CL
-46365,Liverpool FC,FC Porto,1,2,2026-12-09,CL
+46365,Preston North End FC,Portsmouth FC,0,1,2026-12-09,ELC
 46365,PSV,Club Atlético de Madrid,1,1,2026-12-09,CL
-46365,Borussia Dortmund,FC Internazionale Milano,2,1,2026-12-09,CL
-46365,Arsenal FC,Real Madrid CF,2,4,2026-12-09,CL
 46365,Southampton FC,Burnley FC,1,1,2026-12-09,ELC
-46365,VfB Stuttgart,Lille OSC,0,1,2026-12-09,CL
+46365,Racing Club de Lens,FK Bodø/Glimt,4,0,2026-12-09,CL
 46365,LASK Linz,Fenerbahçe SK,2,2,2026-12-09,CL
-46367,Magdeburg,Nurnberg,1,1,2026-12-11,BL2
+46365,VfB Stuttgart,Lille OSC,0,1,2026-12-09,CL
+46365,Arsenal FC,Real Madrid CF,2,4,2026-12-09,CL
+46365,Borussia Dortmund,FC Internazionale Milano,2,1,2026-12-09,CL
+46365,Liverpool FC,FC Porto,1,2,2026-12-09,CL
 46367,Bielefeld,Kaiserslautern,2,2,2026-12-11,BL2
+46367,Magdeburg,Nurnberg,1,1,2026-12-11,BL2
 46367,Hamburger SV,FC Schalke 04,1,3,2026-12-11,BL1
 46367,AJ Auxerre,Toulouse FC,1,1,2026-12-11,FL1
 46367,Udinese Calcio,Frosinone Calcio,2,3,2026-12-11,SA
@@ -711,76 +704,76 @@ jour,domicile,exterieur,buts_dom,buts_ext,date,competition
 46367,Bolton Wanderers FC,Wrexham AFC,1,0,2026-12-11,ELC
 46367,Académico de Viseu FC,FC Arouca,1,1,2026-12-11,PPL
 46368,Braunschweig,Karlsruhe,4,2,2026-12-12,BL2
-46368,Dresden,Cottbus,3,0,2026-12-12,BL2
-46368,Holstein Kiel,Hannover,4,0,2026-12-12,BL2
 46368,Hertha,Darmstadt,1,1,2026-12-12,BL2
-46368,Queens Park Rangers FC,Watford FC,3,2,2026-12-12,ELC
+46368,Holstein Kiel,Hannover,4,0,2026-12-12,BL2
+46368,Dresden,Cottbus,3,0,2026-12-12,BL2
 46368,Preston North End FC,Middlesbrough FC,1,3,2026-12-12,ELC
+46368,Queens Park Rangers FC,Watford FC,3,2,2026-12-12,ELC
 46368,Stoke City FC,West Bromwich Albion FC,1,0,2026-12-12,ELC
 46368,Levante UD,Deportivo Alavés,3,3,2026-12-12,PD
 46368,Cagliari Calcio,Venezia FC,0,0,2026-12-12,SA
-46368,VfB Stuttgart,1. FC Union Berlin,2,1,2026-12-12,BL1
-46368,1. FC Köln,RB Leipzig,4,1,2026-12-12,BL1
-46368,Borussia Dortmund,FC Augsburg,4,2,2026-12-12,BL1
 46368,SC Paderborn 07,SV 07 Elversberg,1,4,2026-12-12,BL1
-46368,Liverpool FC,Leeds United FC,0,0,2026-12-12,PL
+46368,Borussia Dortmund,FC Augsburg,4,2,2026-12-12,BL1
+46368,1. FC Köln,RB Leipzig,4,1,2026-12-12,BL1
+46368,VfB Stuttgart,1. FC Union Berlin,2,1,2026-12-12,BL1
 46368,Blackburn Rovers FC,Derby County FC,0,1,2026-12-12,ELC
-46368,Portsmouth FC,Birmingham City FC,0,1,2026-12-12,ELC
-46368,Ipswich Town FC,Newcastle United FC,0,3,2026-12-12,PL
 46368,Charlton Athletic FC,Swansea City AFC,1,1,2026-12-12,ELC
-46368,West Ham United FC,Bristol City FC,2,0,2026-12-12,ELC
+46368,Ipswich Town FC,Newcastle United FC,0,3,2026-12-12,PL
+46368,Liverpool FC,Leeds United FC,0,0,2026-12-12,PL
 46368,Fulham FC,Brentford FC,0,2,2026-12-12,PL
 46368,Cardiff City FC,Southampton FC,4,1,2026-12-12,ELC
 46368,Wolverhampton Wanderers FC,Millwall FC,1,1,2026-12-12,ELC
 46368,Sheffield United FC,Burnley FC,3,0,2026-12-12,ELC
+46368,Portsmouth FC,Birmingham City FC,0,1,2026-12-12,ELC
+46368,West Ham United FC,Bristol City FC,2,0,2026-12-12,ELC
 46368,Villarreal CF,Rayo Vallecano de Madrid,2,0,2026-12-12,PD
 46368,FC Utrecht,Fortuna Sittard,1,0,2026-12-12,DED
 46368,GD Estoril Praia,CD Santa Clara,2,0,2026-12-12,PPL
 46368,Paris Saint-Germain FC,Paris FC,2,0,2026-12-12,FL1
 46368,US Lecce,US Sassuolo Calcio,0,1,2026-12-12,SA
-46368,Borussia Mönchengladbach,Eintracht Frankfurt,2,2,2026-12-12,BL1
 46368,Manchester City FC,Chelsea FC,3,3,2026-12-12,PL
+46368,Borussia Mönchengladbach,Eintracht Frankfurt,2,2,2026-12-12,BL1
 46368,Málaga CF,FC Barcelona,0,6,2026-12-12,PD
 46368,SC Heerenveen,Go Ahead Eagles,3,0,2026-12-12,DED
 46368,CS Marítimo,Rio Ave FC,1,2,2026-12-12,PPL
+46368,Le Havre AC,Le Mans FC,2,0,2026-12-12,FL1
 46368,OGC Nice,Racing Club de Lens,1,2,2026-12-12,FL1
 46368,Angers SCO,RC Strasbourg Alsace,1,0,2026-12-12,FL1
 46368,Como 1907,Bologna FC 1909,2,1,2026-12-12,SA
 46368,Stade Brestois 29,ES Troyes AC,0,1,2026-12-12,FL1
-46368,Le Havre AC,Le Mans FC,2,0,2026-12-12,FL1
-46368,Real Betis Balompié,Real Racing Club de Santander,1,1,2026-12-12,PD
 46368,PEC Zwolle,SBV Excelsior,0,2,2026-12-12,DED
+46368,Real Betis Balompié,Real Racing Club de Santander,1,1,2026-12-12,PD
 46368,Gil Vicente FC,Sporting Clube de Portugal,0,4,2026-12-12,PPL
 46369,PSV,Telstar 1963,4,1,2026-12-13,DED
 46369,SS Lazio,AS Roma,2,1,2026-12-13,SA
-46369,Greuther Furth,Wolfsburg,0,2,2026-12-13,BL2
 46369,Osnabruck,St Pauli,0,0,2026-12-13,BL2
+46369,Greuther Furth,Wolfsburg,0,2,2026-12-13,BL2
 46369,Bochum,Heidenheim,4,2,2026-12-13,BL2
 46369,Club Atlético de Madrid,Valencia CF,2,2,2026-12-13,PD
-46369,FC Groningen,Feyenoord Rotterdam,6,5,2026-12-13,DED
 46369,Willem II Tilburg,ADO Den Haag,0,0,2026-12-13,DED
-46369,FC Lorient,Lille OSC,2,0,2026-12-13,FL1
-46369,Lincoln City FC,Norwich City FC,2,2,2026-12-13,ELC
+46369,FC Groningen,Feyenoord Rotterdam,6,5,2026-12-13,DED
 46369,Arsenal FC,AFC Bournemouth,4,1,2026-12-13,PL
-46369,FC Internazionale Milano,Torino FC,3,3,2026-12-13,SA
+46369,Lincoln City FC,Norwich City FC,2,2,2026-12-13,ELC
 46369,Brighton & Hove Albion FC,Everton FC,2,1,2026-12-13,PL
+46369,FC Lorient,Lille OSC,2,0,2026-12-13,FL1
 46369,Sunderland AFC,Nottingham Forest FC,2,2,2026-12-13,PL
+46369,FC Internazionale Milano,Torino FC,3,3,2026-12-13,SA
 46369,1. FSV Mainz 05,SC Freiburg,1,4,2026-12-13,BL1
 46369,RC Deportivo La Coruña,Athletic Club,1,1,2026-12-13,PD
 46369,Moreirense FC,FC Famalicão,2,2,2026-12-13,PPL
 46369,Casa Pia AC,CD Nacional,0,1,2026-12-13,PPL
 46369,AZ,NEC,0,1,2026-12-13,DED
 46369,Stade Rennais FC 1901,AS Monaco FC,4,2,2026-12-13,FL1
-46369,Coventry City FC,Aston Villa FC,0,6,2026-12-13,PL
 46369,TSG 1899 Hoffenheim,FC Bayern München,3,1,2026-12-13,BL1
+46369,Coventry City FC,Aston Villa FC,0,6,2026-12-13,PL
 46369,Parma Calcio 1913,ACF Fiorentina,1,0,2026-12-13,SA
 46369,Real Sociedad de Fútbol,Getafe CF,2,0,2026-12-13,PD
 46369,Vitória SC,FC Alverca,2,1,2026-12-13,PPL
 46369,SV Werder Bremen,Bayer 04 Leverkusen,0,3,2026-12-13,BL1
 46369,AFC Ajax,SC Cambuur-Leeuwarden,2,1,2026-12-13,DED
 46369,Crystal Palace FC,Manchester United FC,2,1,2026-12-13,PL
-46369,SSC Napoli,AC Milan,1,1,2026-12-13,SA
 46369,Olympique Lyonnais,Olympique de Marseille,1,2,2026-12-13,FL1
+46369,SSC Napoli,AC Milan,1,1,2026-12-13,SA
 46369,Real Madrid CF,CA Osasuna,5,0,2026-12-13,PD
 46369,FC Porto,CF Estrela da Amadora,3,2,2026-12-13,PPL
 46370,Atalanta BC,Genoa CFC,3,0,2026-12-14,SA
@@ -795,9 +788,9 @@ jour,domicile,exterieur,buts_dom,buts_ext,date,competition
 46374,FC Bayern München,SV Werder Bremen,2,0,2026-12-18,BL1
 46374,US Lecce,FC Internazionale Milano,1,5,2026-12-18,SA
 46374,West Bromwich Albion FC,Sheffield United FC,2,0,2026-12-18,ELC
-46375,St Pauli,Hertha,1,4,2026-12-19,BL2
-46375,Karlsruhe,Dresden,3,4,2026-12-19,BL2
 46375,Bochum,Magdeburg,2,3,2026-12-19,BL2
+46375,Karlsruhe,Dresden,3,4,2026-12-19,BL2
+46375,St Pauli,Hertha,1,4,2026-12-19,BL2
 46375,Wolfsburg,Bielefeld,1,1,2026-12-19,BL2
 46375,Watford FC,Bolton Wanderers FC,3,2,2026-12-19,ELC
 46375,Brentford FC,Newcastle United FC,1,4,2026-12-19,PL
@@ -808,24 +801,24 @@ jour,domicile,exterieur,buts_dom,buts_ext,date,competition
 46375,Sevilla FC,Real Racing Club de Santander,4,0,2026-12-19,PD
 46375,US Sassuolo Calcio,Parma Calcio 1913,4,1,2026-12-19,SA
 46375,FC Augsburg,SC Paderborn 07,3,2,2026-12-19,BL1
-46375,Bayer 04 Leverkusen,Eintracht Frankfurt,4,1,2026-12-19,BL1
 46375,SV 07 Elversberg,Hamburger SV,1,1,2026-12-19,BL1
+46375,Bayer 04 Leverkusen,Eintracht Frankfurt,4,1,2026-12-19,BL1
 46375,1. FSV Mainz 05,1. FC Köln,2,2,2026-12-19,BL1
-46375,Manchester City FC,Hull City AFC,2,1,2026-12-19,PL
 46375,AFC Bournemouth,Coventry City FC,1,1,2026-12-19,PL
-46375,Norwich City FC,Wolverhampton Wanderers FC,3,1,2026-12-19,ELC
-46375,Wrexham AFC,Queens Park Rangers FC,2,1,2026-12-19,ELC
-46375,Burnley FC,Stoke City FC,3,3,2026-12-19,ELC
-46375,Southampton FC,Blackburn Rovers FC,3,2,2026-12-19,ELC
-46375,Derby County FC,Lincoln City FC,1,1,2026-12-19,ELC
-46375,Leeds United FC,Fulham FC,3,0,2026-12-19,PL
 46375,Middlesbrough FC,Portsmouth FC,1,0,2026-12-19,ELC
+46375,Leeds United FC,Fulham FC,3,0,2026-12-19,PL
+46375,Manchester City FC,Hull City AFC,2,1,2026-12-19,PL
+46375,Southampton FC,Blackburn Rovers FC,3,2,2026-12-19,ELC
+46375,Wrexham AFC,Queens Park Rangers FC,2,1,2026-12-19,ELC
+46375,Derby County FC,Lincoln City FC,1,1,2026-12-19,ELC
+46375,Burnley FC,Stoke City FC,3,3,2026-12-19,ELC
+46375,Norwich City FC,Wolverhampton Wanderers FC,3,1,2026-12-19,ELC
 46375,Valencia CF,RCD Espanyol de Barcelona,0,2,2026-12-19,PD
 46375,SBV Excelsior,AZ,1,3,2026-12-19,DED
 46375,AC Milan,Como 1907,1,1,2026-12-19,SA
-46375,CA Osasuna,Villarreal CF,1,3,2026-12-19,PD
-46375,Liverpool FC,Tottenham Hotspur FC,2,1,2026-12-19,PL
 46375,RB Leipzig,Borussia Dortmund,2,0,2026-12-19,BL1
+46375,Liverpool FC,Tottenham Hotspur FC,2,1,2026-12-19,PL
+46375,CA Osasuna,Villarreal CF,1,3,2026-12-19,PD
 46375,Fortuna Sittard,Sparta Rotterdam,1,2,2026-12-19,DED
 46375,FC Alverca,Gil Vicente FC,0,1,2026-12-19,PPL
 46375,AS Roma,Juventus FC,0,3,2026-12-19,SA
@@ -834,17 +827,17 @@ jour,domicile,exterieur,buts_dom,buts_ext,date,competition
 46375,FC Arouca,Casa Pia AC,1,1,2026-12-19,PPL
 46376,NEC,ADO Den Haag,3,0,2026-12-20,DED
 46376,ACF Fiorentina,Bologna FC 1909,1,3,2026-12-20,SA
-46376,Heidenheim,Braunschweig,3,2,2026-12-20,BL2
 46376,Darmstadt,Greuther Furth,2,0,2026-12-20,BL2
 46376,Hannover,Kaiserslautern,3,1,2026-12-20,BL2
+46376,Heidenheim,Braunschweig,3,2,2026-12-20,BL2
 46376,Rayo Vallecano de Madrid,Málaga CF,3,2,2026-12-20,PD
-46376,SC Cambuur-Leeuwarden,FC Groningen,1,2,2026-12-20,DED
 46376,Feyenoord Rotterdam,FC Twente '65,1,4,2026-12-20,DED
+46376,SC Cambuur-Leeuwarden,FC Groningen,1,2,2026-12-20,DED
 46376,Nottingham Forest FC,Everton FC,2,1,2026-12-20,PL
+46376,Brighton & Hove Albion FC,Ipswich Town FC,4,0,2026-12-20,PL
 46376,Venezia FC,AC Monza,1,2,2026-12-20,SA
 46376,Sunderland AFC,Crystal Palace FC,2,2,2026-12-20,PL
 46376,Torino FC,Cagliari Calcio,1,0,2026-12-20,SA
-46376,Brighton & Hove Albion FC,Ipswich Town FC,4,0,2026-12-20,PL
 46376,SC Freiburg,VfB Stuttgart,2,1,2026-12-20,BL1
 46376,RC Celta de Vigo,Club Atlético de Madrid,0,2,2026-12-20,PD
 46376,CD Nacional,Moreirense FC,1,1,2026-12-20,PPL
