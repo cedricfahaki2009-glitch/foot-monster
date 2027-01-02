@@ -89,7 +89,7 @@ th:first-child,td:first-child{text-align:left}th{color:var(--muted);font-weight:
 
 <script>
 const CFG = { url: "https://jtnjvjnpuqxlavacxwqh.supabase.co", key: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imp0bmp2am5wdXF4bGF2YWN4d3FoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY5MzEzNTMsImV4cCI6MjExMjUwNzM1M30.EXleWpiOf47evlfkG90atGdMMLCfCE8iQTcyS5zAXMU" };
-const LIGUES = { PL: "Premier League", FL1: "Ligue 1", PD: "Liga", SA: "Serie A", BL1: "Bundesliga", PPL: "Liga Portugal", ELC: "Championship", BL2: "Bundesliga 2" };
+const LIGUES = { PL: "Premier League", FL1: "Ligue 1", PD: "Liga", SA: "Serie A", BL1: "Bundesliga", PPL: "Liga Portugal", ELC: "Championship", BL2: "Bundesliga 2", DED: "Eredivisie" }; };
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const pct = v => Math.round((v ?? 0) * 100) + "%";
@@ -350,7 +350,7 @@ matchCard = function (p, open) {
 
 /* ===== Étiquette "Sûr" (ajout) : validée par backtest sur +/- 2,5 buts, 5 championnats ===== */
 const SEUIL_SUR = 0.65, LIGUES_SURES = new Set(["PL", "FL1", "PD", "SA", "BL1"]);
-const LIGUES_SURES_R = new Set(["PL", "FL1", "PD", "SA", "BL1", "PPL", "ELC"]); /* PPL et ELC : seulement le 1X2, validé sur 1 683 et 3 041 matchs */
+const LIGUES_SURES_R = new Set(["PL", "FL1", "PD", "SA", "BL1", "PPL", "ELC", "DED"]); /* PPL et ELC : seulement le 1X2, validé sur 1 683 et 3 041 matchs */
 function surete(p) {
   const o = ODDS[p.match_id];
   if (!o || o.bk_over25 == null || !LIGUES_SURES.has(p.competition)) return null;
