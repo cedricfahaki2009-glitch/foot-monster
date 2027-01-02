@@ -15,7 +15,7 @@ SB = os.environ.get("SUPABASE_URL", "").rstrip("/")
 KEY = os.environ.get("SUPABASE_SERVICE_KEY", "")
 H = {"apikey": KEY, "Authorization": "Bearer " + KEY, "Content-Type": "application/json"}
 ESPN = {"PL": "eng.1", "ELC": "eng.2", "FL1": "fra.1", "PD": "esp.1", "SA": "ita.1",
-        "BL1": "ger.1", "BL2": "ger.2", "PPL": "por.1", "CL": "uefa.champions"}
+        "BL1": "ger.1", "BL2": "ger.2", "PPL": "por.1", "CL": "uefa.champions", "DED": "ned.1"}}
 STOP = {"fc", "afc", "cf", "ac", "as", "sc", "us", "ssc", "rc", "rcd", "ud", "cd", "ca", "sv", "vfb",
         "vfl", "tsg", "fsv", "1", "04", "05", "96", "de", "the", "1899", "1909", "hsc", "calcio", "club"}
 
